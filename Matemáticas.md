@@ -128,9 +128,25 @@
 2. Después lo de adentro
 3. Por ultimo seguimos como una ecuación normal
 
+# Fracciones:
 
+## Suma y Resta
 
+1. Comprobar Denominadores: 
 
+* 1/7 - 1/9 = ?
+* 10/3 + 2/4 = ? 
 
+2. Si es el mismo valor, se mantiene igual sino se calcula el m.c.m. 
+
+* 3/5 + 6/5 = 3+6/5 = 9/5
+* 3/2 - 2/5 = ?
+
+3. Para el paso de hacer calculado el m.c.m., tenemos que calcular los números.
+
+* 1/7 - 1/9 = 9-7/63 = 2/63
+* 10/3 + 2/4 = 40+6/12= 46/12
+
+**Nota:** Dividimos por abajo con el numero 7 después ese numero lo multiplicamos con el 1 y lo ponemos arriba del 63 así también con el 9.
 
 
