@@ -14,7 +14,7 @@
 
 ## Espacio geográfico
 
-* Es un lugar de la superficie terrestre en el cual el hombre vive y desarrolla sus actividades. El paisaje es un espacio geográfico, que se modifica constantemente
+* Es un lugar de la superficie terrestre en el cual el hombre vive y desarrolla sus actividades. El paisaje es un espacio geográfico, que se modifica constantement
 
 ## Elementos
 
@@ -30,3 +30,17 @@
 
 * En los mapas hay un cuadro de referencia donde tenemos toda la información necesaria para su interpretación. Allí encontramos los signos cartográficos.
 
+## Escalas
+
+* Es la relacion o proporción entre las dimensiones verdaderas del terreno y el tamaño dibujado.
+
+* **Tipos de escalas**
+
+1. Numerales: es una proporcio9n donde el numerador expresa la longitud en el dibujo.
+
+2. Grafica: es una recta graduada en partes iguales , cada segmento representa las distintas reales
+
+3. Cromática: el color representa las alturas y profundidades del espacio geográfico.
+
+* Relieve emergido: sobre el nivel del mar.
+* Relieve sumergido: debajo del nivel del mar.
