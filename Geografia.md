@@ -44,3 +44,15 @@
 
 * Relieve emergido: sobre el nivel del mar.
 * Relieve sumergido: debajo del nivel del mar.
+
+## La división de América
+
+1. Vista geográfico: América del norte y central coinciden con el limite político entre México, Guatemala y Belice, mientras que América central y del sur es entre Panamá y Colombia.
+
+2. Vista geográfica geológica: el limite entre América del norte y central esta en el istmo de Tehuantepec, en México. El limite entre América central y del sur esta en el rio Atrato y el rio San Juan.
+
+3. Vista cultural: se divide en América anglosajona en la parte septentrional y América latina en la zona meridional.
+
+## División política de américa
+
+1. America del norte: 
