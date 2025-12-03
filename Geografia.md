@@ -57,11 +57,11 @@
 
 1. América del norte:
 
-* Groenlandia= Pertenece a Dinamarca
-* Alaska= pertenece a EEUU
-* Canadá= Ottawa
-* EEUU= Washington
-* México= México
+* Groenlandia -> Pertenece a Dinamarca
+* Alaska -> pertenece a EEUU
+* Canadá -> Ottawa
+* EEUU -> Washington
+* México -> México
 
 2. América Central:
 
