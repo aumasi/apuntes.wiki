@@ -55,4 +55,43 @@
 
 ## División política de américa
 
-1. America del norte: 
+1. América del norte:
+
+* Groenlandia= Pertenece a Dinamarca
+* Alaska= pertenece a EEUU
+* Canadá= Ottawa
+* EEUU= Washington
+* México= México
+
+2. América Central:
+
+* Guatemala -> Cd de Guatemala
+* Belice -> Belmopán
+* El Salvador -> San Salvador
+* Honduras -> Tegucigalpa
+* Nicaragua -> Managua
+* Costa Rica -> San José
+* Panamá -> Panamá
+* Bahamas -> Nassau
+* Cuba -> La Habana
+* Jamaica -> Kingston
+* Haití -> Pt. Príncipe
+* Republica Dominicana -> Sta. Dominicana
+* Puerto Rico -> S. Juan
+
+3. América del Sur:
+
+* Colombia -> Bogotá
+* Venezuela -> Caracas
+* Guyana -> Georgetown
+* Surinam -> Paramaribo
+* Guayana Francesa -> Cayena
+* Brasil -> Brasilia
+* Perú -> Lima
+* Ecuador -> Quito
+* Chile -> Santiago
+* Rep. Argentina -> CABA
+* Uruguay -> Montevideo
+* Paraguay -> Asunción
+* Bolivia -> La Paz/Sucre
+ 
