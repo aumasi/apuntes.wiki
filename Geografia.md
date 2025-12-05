@@ -10,7 +10,7 @@
 * Sociedad: hombre, cultura
 * Actividad: son aquellas que hacemos.
 
-2. Método es procedimientos- forma y proceso
+2. Método es procedimientos, forma y proceso
 
 ## Espacio geográfico
 
@@ -34,7 +34,7 @@
 
 * Es la relacion o proporción entre las dimensiones verdaderas del terreno y el tamaño dibujado.
 
-* **Tipos de escalas**
+> Tipos de escalas
 
 1. Numerales: es una proporcio9n donde el numerador expresa la longitud en el dibujo.
 
@@ -47,15 +47,15 @@
 
 ## La división de América
 
-1. Vista geográfico: América del norte y central coinciden con el limite político entre México, Guatemala y Belice, mientras que América central y del sur es entre Panamá y Colombia.
+* Vista geográfico: América del norte y central coinciden con el limite político entre México, Guatemala y Belice, mientras que América central y del sur es entre Panamá y Colombia.
 
-2. Vista geográfica geológica: el limite entre América del norte y central esta en el istmo de Tehuantepec, en México. El limite entre América central y del sur esta en el rio Atrato y el rio San Juan.
+* Vista geográfica geológica: el limite entre América del norte y central esta en el istmo de Tehuantepec, en México. El limite entre América central y del sur esta en el rio Atrato y el rio San Juan.
 
-3. Vista cultural: se divide en América anglosajona en la parte septentrional y América latina en la zona meridional.
+* Vista cultural: se divide en América anglosajona en la parte septentrional y América latina en la zona meridional.
 
 ## División política de américa
 
-1. América del norte:
+>  América del norte:
 
 * Groenlandia -> Pertenece a Dinamarca
 * Alaska -> pertenece a EEUU
@@ -63,7 +63,7 @@
 * EEUU -> Washington
 * México -> México
 
-2. América Central:
+>  América Central:
 
 * Guatemala -> Cd de Guatemala
 * Belice -> Belmopán
@@ -79,7 +79,7 @@
 * Republica Dominicana -> Sta. Dominicana
 * Puerto Rico -> S. Juan
 
-3. América del Sur:
+> América del Sur:
 
 * Colombia -> Bogotá
 * Venezuela -> Caracas
@@ -94,4 +94,52 @@
 * Uruguay -> Montevideo
 * Paraguay -> Asunción
 * Bolivia -> La Paz/Sucre
+
+## La Deriva Continental
+
+* ALFRED LOTRAR WEGENER (Berlin, 1880, 1930)
+
+* Fue geoficico y meteorologo aleman, tenia un doctorado en Astronomia, se intereso por la geofisica, meteorologia y dimatologia. Fue el primero que uso los globos aerostaticos para estudiar las corrientes del aire. Realizo 3 expediciones a groenlandia, en la ultima murio. Hizo la **Teoria de la deriva continental**
+
+* En 1911 se intereso por el descubrimiento de restos fosiles de vegetales de identicas caracteriasticas morfologicas hallados en lugares opuestos. Las similitudes le surgieron la posibilidad de que la igualdad de la evidencia fósil debiera que ambos hubieran estado en algún  momentos del pasado geológico terrestre unidos.
+
+* En 1915 expuso su teoría **El origen de los continentes y océanos**. La teoría dice que los  continentes no estuvieron siempre en su posición actual. Afirmo el movimiento de las **Placas Tectónicas**, los continentes han ido moviéndose y formando nuevos continentes y aun siguen.
+
+* Hace 220 millones de años existió un super continente llamado **Pangea**, a partir de **Bordes Divergentes** se separo en dos continentes llamados **Laurasia y Gondwana**. Norteamérica se separo de _Europa_, la _India_ se unió a _Asia_, _Australia_ se separo de la _Antártida_ y _Sudamérica_ se  separo de _África_. 
+
+## Clima
+
+* Es el promedio de todos los estados del tiempo en un lapso prolongado de observación. Su influencia afecta a todos los elementos del espacio geográfico.
+
+> Tienen influencia en:
+ * La distribución de la población
+ * Modos de vida
+ * En la salud
+ * Condicionan las actividades económicas
+ * Modela las formas de relieve
+ * Caudal de los ríos
+ * Flora la fauna
+
+* **Tiempo**: es el conjunto de fenómenos metrológicos que caracterizan el estado de la atmosfera en un momento dado.
+
+## Los elementos y procesos climáticos
+
+> La distribución de las temperaturas:
+
+* Del ecuador hacia los polos la T° desciende a razón de 1° por 180km.
+* La T° disminuye a razón de primera cada 180mts.
+
+> Circulación atmosférica:
+
+* Originan los vientos alisios en la zona ecuatorial, los vientos polares en la altura latitudes.
+
+
+
+
+
+ 
+
+
+ 
+
  
