@@ -102,7 +102,17 @@
 *Sistema Métrico Legal Argentino
 
 # Fuerzas 
-* es una acción de un cuerpo o sistema sobre otros u otro.
+* Es una acción de un cuerpo o sistema sobre otros u otro.
+
+> Características:
+
+* Pueden cambiar de velocidad, la forma, o la posición de un cuerpo.
+
+* Es una magnitud vectorial
+
+* Las fuerzas pueden ser de contacto o a distancia.
+
+* Aplica una distancia es trabajo. 
 
 >Tipos de fuerzas:
 
@@ -117,22 +127,40 @@
 * Fricción o Rozamiento: cuando un cuerpo se mueve sobre otro.
 
 ## Vectores
-* es un segmento de recta orientado, y se utiliza para representar fuerzas. Un vector tiene:
+* Es un segmento de recta orientado, y se utiliza para representar fuerzas. Un vector tiene:
 
-* un punto de inicio
-* modulo (longitud)
-* dirección (recta de Accio)
-* sentido (haciendo donde apunta la fecha)
+* Un punto de inicio
+* Modulo (longitud)
+* Dirección (recta de Accio)
+* Sentido (haciendo donde apunta la fecha)
 
 ## Unidad de Medida 
-* sémela newton = n
-* sistema técnico kilogramos fuerza: kgf o kg; tonelada = tn
-* sistema ingles libra fuerza = ibf o ib
-* se mide con un dinamómetro
+* Sémela newton = n
+* Sistema técnico kilogramos fuerza: kgf o kg; tonelada = tn
+* Sistema ingles libra fuerza = ibf o ib
+* Se mide con un dinamómetro
 
-## Método Polar: en el se representan las fuerzas usando un ángulo y una escala para las fuerzas usando un ángulo y una escala para las fuerzas que representa y así queda definido el vector.
+## Método Polar:
+* En el se representan las fuerzas usando un ángulo y una escala para las fuerzas usando un ángulo y una escala para las fuerzas que representa y así queda definido el vector.
 
-## Método Cartesiano: para representar las fuerzas necesitamos un sistema de coordenadas cartesiano (x, y) puntos de inicio y fin de las fuerzas.
+## Método Cartesiano:
+* Para representar las fuerzas necesitamos un sistema de coordenadas cartesiano (x, y) puntos de inicio y fin de las fuerzas.
+
+## Tipos de fuerzas de acuerdo al punto aplicación:
+
+* Colineales: comparten dirección, punto de aplicación y puede tener el mismo sentido u opuesto. puede ser equilibradas o no.
+
+* Paralelas: las direcciones son paralelas entre si, y pueden ser de sentido igual o contrario, no comparten el punto de aplicación.
+
+* Concurrentes: comparten el punto de aplicación y ser equilibrados o no.
+
+
+
+
+
+
+
+
 
 
 
