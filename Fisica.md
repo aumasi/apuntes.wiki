@@ -39,7 +39,7 @@
 
 * Es un método para obtener nuevos conocimientos atreves de la Observación, Planteo del problema, Hipótesis, Experimentación, Interpretación, Análisis de datos y conclusión.
 
-## Magnitudes y Mediciones
+# Magnitudes y Mediciones
 
 * Magnitudes físicas: son cantidades o propiedades que se pueden medir como la longitud, masa, tiempo, etc.
 
@@ -100,6 +100,42 @@
 
 ## SIMELA: 
 *Sistema Métrico Legal Argentino
+
+# Fuerzas 
+* es una acción de un cuerpo o sistema sobre otros u otro.
+
+>Tipos de fuerzas:
+
+* Eléctricas: ocurren debido a cargas eléctricas y puede ser de atracción o de repulsión.
+
+* Magnéticas: ocurren debido a la existencia de imanes o electroimanes. Los polos se atraen y los iguales se repelan.
+
+* Gravitatorias: todas las masas se atraen, las fuerzas son solo de atracción.
+
+* Nucleares: son las que mantienen unidas a la partículas que forman el núcleo de un átomo.
+
+* Fricción o Rozamiento: cuando un cuerpo se mueve sobre otro.
+
+## Vectores
+* es un segmento de recta orientado, y se utiliza para representar fuerzas. Un vector tiene:
+
+* un punto de inicio
+* modulo (longitud)
+* dirección (recta de Accio)
+* sentido (haciendo donde apunta la fecha)
+
+## Unidad de Medida 
+* sémela newton = n
+* sistema técnico kilogramos fuerza: kgf o kg; tonelada = tn
+* sistema ingles libra fuerza = ibf o ib
+* se mide con un dinamómetro
+
+## Método Polar: en el se representan las fuerzas usando un ángulo y una escala para las fuerzas usando un ángulo y una escala para las fuerzas que representa y así queda definido el vector.
+
+## Método Cartesiano: para representar las fuerzas necesitamos un sistema de coordenadas cartesiano (x, y) puntos de inicio y fin de las fuerzas.
+
+
+
 
 
 
