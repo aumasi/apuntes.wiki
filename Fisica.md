@@ -69,15 +69,15 @@
 * Intensivas: no varían con la masa de un cuerpo.
 
 ## Medir
-* determina una cantidad demediada o dimensión utilizado una unidad de medida.
-*Las ciencias que estudian las mediciones son la metrología la ciencia de la medición.
-*Hacer una medición depende de quien la haga y en que especio se realice. 
+* Determina una cantidad demediada o dimensión utilizado una unidad de medida.
+* Las ciencias que estudian las mediciones son la metrología la ciencia de la medición.
+* Hacer una medición depende de quien la haga y en que especio se realice. 
 
 ## Patrón de medida 
-*es una referencia para hacer los instrumentos.
+* Es una referencia para hacer los instrumentos.
 
 ## Unidad de medida
- *es un conjunto de unidades que se utiliza para medir magnitudes físicas.
+* Es un conjunto de unidades que se utiliza para medir magnitudes físicas.
 
 ## Los errores de una medición son:
 
@@ -91,15 +91,15 @@
 
 * La primeras mediciones tenían como unidad alguna parte del cuerpo y el tiempo se media a partir de los ciclos del sol y la luna.
 
-*Con el tiempo cuando empezó el comercio se necesitaba medidas mas precisas y universales 
+* Con el tiempo cuando empezó el comercio se necesitaba medidas mas precisas y universales 
 
 * La oficina internacional de pesos y medidas definió una nueva unidad de medida como las termométricas y las céntricas.
 
 ## INTI: 
-*(Instituto Nacional de Tecnología Industrial) Es el organismo publico que controla las mediciones y su exactitud. También es responsable técnico de la verificación de institutos de medición. Estudian los productos industriales que compramos.
+* (Instituto Nacional de Tecnología Industrial) Es el organismo publico que controla las mediciones y su exactitud. También es responsable técnico de la verificación de institutos de medición. Estudian los productos industriales que compramos.
 
 ## SIMELA: 
-*Sistema Métrico Legal Argentino
+* Sistema Métrico Legal Argentino
 
 # Fuerzas 
 * Es una acción de un cuerpo o sistema sobre otros u otro.
@@ -153,6 +153,81 @@
 * Paralelas: las direcciones son paralelas entre si, y pueden ser de sentido igual o contrario, no comparten el punto de aplicación.
 
 * Concurrentes: comparten el punto de aplicación y ser equilibrados o no.
+
+# Energía
+
+* Es la capacidad de realizar una acción o producir una transformación.
+
+> Características
+
+* Puede presentarse en diferentes formas
+* Puede transformarse de una forma a otra
+* No pude ser creada ni destruida
+* Se puede transferir de un objeto a otro
+* Puede acumularse 
+* No se puede ver
+
+## Unidad de medida
+
+* SIMELA : joule = J
+* Sistema técnico kilo cabria = Kcal
+* Equivalencia 1 kcal = 4186J = 4186KJ
+
+## Fuentes de energía
+
+> Energía renovable
+
+* Son aquellas presentes en la naturaleza que no se agota
+
+* Ventajas: son buenas con el medio ambiente, son infinitas y son seguras para las personas
+
+* Inconvenientes: no todos los lugares tienen los mismos recursos naturales
+
+> Energía no renovable
+
+* Son aquellas que se encuentran de forma limitada y no se regeneran de forma natural
+
+* Desventajas: dañan a la atmosfera, se pueden originar catástrofes ambientales muy graves
+
+## Fuentes de energía
+
+* El sol: proporciona energía radiante que llega a la tierra en forma de fotones. Podemos transforma en E. mecánica.
+
+* Corriente de agua: se aprovecha el caudal que trae un rio y el desnivel. Se transforma en E. mecánica.
+
+* El viento: la energía cinética que trae el viento. Se trasforman en mecánica y luego en eléctrica.
+
+* Alimento: estos son la energía necesaria para vivir, bajo la forma de carbohidratos, grasas o proteínas.
+
+* Combustible fósiles: a través de la combustión se libera energía química acumulada en los enlaces químicos. Se transforma en energía térmica.
+
+* Urano: es el combustible de las centrales nucleares. Se puede obtener energía térmica, puede producir cáncer.
+
+* Biomasa: es la materia orgánica por la cual se produce energía. Se transforma en energía térmica.
+
+> Forma de energía
+
+* E. mecánica: es la suma de la energía cinética y la energía potencial.
+
+* E. térmica: es la energía resultante de la temperatura de un cuerpo.
+
+* E. química: es un tipo de energía acumulada en los enlaces químicos de las partículas que forman la materia.
+
+* E. nuclear: es la energía contenida en el núcleo de los átomos, y se libera por reacciones de función o de fisión nuclear.
+
+* E. eléctrica: es la energía que se manifiesta cuando se mueve cargas eléctricas a lo largo de un conductor.
+
+* E. magnética: es cuando ocurren fuerzas de atracción o de repulsión entre los polos de un imán o electroimán
+
+* Ondas eléctricas: son una forma de transmitir energía entre dos cuerpos.
+
+
+
+
+
+
+
+
 
 
 
