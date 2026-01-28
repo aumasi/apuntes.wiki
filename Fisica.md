@@ -101,7 +101,7 @@
 ## SIMELA: 
 * Sistema Métrico Legal Argentino
 
-# Fuerzas 
+# Fuerza 
 * Es una acción de un cuerpo o sistema sobre otros u otro.
 
 > Características:
