@@ -205,7 +205,7 @@
 
 * Biomasa: es la materia orgánica por la cual se produce energía. Se transforma en energía térmica.
 
-## Forma de energía
+## Formas de energía
 
 * E. mecánica: es la suma de la energía cinética y la energía potencial.
 
