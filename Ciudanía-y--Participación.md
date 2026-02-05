@@ -1,4 +1,4 @@
-## El Hombre
+# El Hombre
 
 * Es una **sustancia individual de naturaleza racional**. Esta compuesta por un alma y cuerpo, tiene consiencia de si mismo, es sensible, pensante, inteligente y gosa de su libertad. El también tiene derechos que están determinados por la situación.
 
