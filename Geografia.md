@@ -45,7 +45,7 @@
 * Relieve emergido: sobre el nivel del mar.
 * Relieve sumergido: debajo del nivel del mar.
 
-## La división de América
+# La división de América
 
 * Vista geográfico: América del norte y central coinciden con el limite político entre México, Guatemala y Belice, mientras que América central y del sur es entre Panamá y Colombia.
 
@@ -95,7 +95,7 @@
 * Paraguay -> Asunción
 * Bolivia -> La Paz/Sucre
 
-## La Deriva Continental
+# La Deriva Continental
 
 * ALFRED LOTRAR WEGENER (Berlin, 1880, 1930)
 
@@ -107,7 +107,7 @@
 
 * Hace 220 millones de años existió un super continente llamado **Pangea**, a partir de **Bordes Divergentes** se separo en dos continentes llamados **Laurasia y Gondwana**. Norteamérica se separo de _Europa_, la _India_ se unió a _Asia_, _Australia_ se separo de la _Antártida_ y _Sudamérica_ se  separo de _África_. 
 
-## Clima
+# Clima
 
 * Es el promedio de todos los estados del tiempo en un lapso prolongado de observación. Su influencia afecta a todos los elementos del espacio geográfico.
 
