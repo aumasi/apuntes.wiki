@@ -55,6 +55,81 @@
 ## Persona jurídica
 * Una identidad legal que tiene derechos y obligaciones, pero no tiene presencia física.
 
+# Los derechos humanos
+
+## Las caracteristicas de los derechos humanos:
+
+* Innatos: surgen de la propia naturaleza humana
+* Inmutables: son los mismos en cualquier epoca y cultura
+* Universales: son para todos los humanos sin distincion
+* Irrenunciables: ningun humano puede renunciar a ellos ni permitir que estos no sean cumplidos
+* Inalienables: no pueden transmitirse
+* Obligatorios: estan por encima de la ley, deben ser respetados por todas las personas y estados
+* Indivisibles: todos estan relacionados si alguna se altera afecta a las demas
+
+## Clasificacion de los derechos humanos
+
+* Titulares: son aquellos que poseen ese derecho o se ven beneficiados por el
+
+* Destinatarios: son las entidades sobre las que recae la obligacion de que se cumplan los derechos
+
+* Objeto: es aquello que el derecho busca proteger
+
+## Derechos humanos
+
+> 1° Generacion:
+* surgio entre los siglos XVIII y XIX, busco garantizar las libertades civiles y los derechos politicos.
+ 
+> > Derechos civiles:
+
+* derechos a la vida
+* derecho a la libertad 
+* derecho a poseer bienes
+* derecho a la seguridad publica
+
+> > Derechos politicos:
+
+* derecho a votar y a ser elegidos
+* derecho a la protesta
+
+> 2° Generacion: 
+* se formo entre los siglos XIX y XX,y busco garantizar una mejor calidad de vida para las personas. Son derechos sociales, economicos y culturales.
+
+ > > Derechos economicos, sociales y culturales:
+
+* derecho al trabajo digno
+* derecho a la educacion
+* derechos a la salud
+* derecho a la vivienda adecuada
+* derecho a la alimentacion
+
+> 3° Generacion
+
+* entraron en debate en los ultimos años acerca de algunos grupos en particular, con el fin de garantizar una mejor convivencia. Promueven la paz y la solidaridad.
+
+> > Derechos de solidaridad
+
+* derecho a la asistencia humana
+* derecho al desarrollo de la paz
+* derecho al medio ambiente sano
+* derecho a la libre determinacion de los pueblos
+
+## Libertad
+
+* un valor innato en el hombre
+* es un derecho
+* le permite elegir entre distintas posibilidades
+* tiene limite
+* quien no lo respete recivira un castigo
+
+##
+
+ 
+
+
+
+
+
 
 
 
