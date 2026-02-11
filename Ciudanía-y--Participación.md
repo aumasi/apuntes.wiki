@@ -1,6 +1,6 @@
 # El Hombre
 
-* Es una **sustancia individual de naturaleza racional**. Esta compuesta por un alma y cuerpo, tiene consiencia de si mismo, es sensible, pensante, inteligente y gosa de su libertad. El también tiene derechos que están determinados por la situación.
+* Es una **sustancia individual de naturaleza racional**. Esta compuesta por un alma y cuerpo, tiene conciencia de si mismo, es sensible, pensante, inteligente y goza de su libertad. El también tiene derechos que están determinados por la situación.
 
 ## La singularidad
 * Es un ser único e irrepetible a comparación de los demás.
@@ -17,13 +17,13 @@
 ## Persona compuesto de cuerpo y alma:
 
 >  Cuerpo:
- * Parte material que se encuentra a la vista
+ * Parte material que se encuentra a la vista.
  * Su funcionamiento se en caiga la anatomía, bilogía, etc.
 
 >  Alma:
- * Parte espiritual 
- * De constitución psicológica
- * Espíritu, facultades
+ * Parte espiritual. 
+ * De constitución psicológica.
+ * Espíritu, facultades.
 
 ## Dignidad
 * Un valor único y supremo de respeto, nada nos puede quitarnos la condición de persona. Es total y no depende de otras cosas. Es la base de los derechos que tenemos todos.
@@ -36,11 +36,11 @@
  * Lingüística: escribir, leer, contar, cuentos, etc.
  * Lógica matemática: resolución de problemas matemáticos.
  * Musical: identificar, reconocer, crear, etc.
- * Inter personal: se comunican bien y son lideres en sus grupos
+ * Inter personal: se comunican bien y son lideres en sus grupos.
  * Corporal y quinésica: deporte, baile, manualidades.
  * Intra personal: percibir, imaginar, visualizar, etc.
  * Visual y espacial: percibir, imaginar, visualizar, etc.
- * Naturista: atracción y sensibilidad por el mundo natural
+ * Naturista: atracción y sensibilidad por el mundo natural.
 
 
 ## Personas físicas
@@ -57,72 +57,78 @@
 
 # Los derechos humanos
 
-## Las caracteristicas de los derechos humanos:
+## Las características de los derechos humanos:
 
-* Innatos: surgen de la propia naturaleza humana
-* Inmutables: son los mismos en cualquier epoca y cultura
-* Universales: son para todos los humanos sin distincion
-* Irrenunciables: ningun humano puede renunciar a ellos ni permitir que estos no sean cumplidos
-* Inalienables: no pueden transmitirse
-* Obligatorios: estan por encima de la ley, deben ser respetados por todas las personas y estados
-* Indivisibles: todos estan relacionados si alguna se altera afecta a las demas
+* Innatos: surgen de la propia naturaleza humana.
+* Inmutables: son los mismos en cualquier época y cultura.
+* Universales: son para todos los humanos sin distinción.
+* Irrenunciables: ningún humano puede renunciar a ellos ni permitir que estos no sean cumplidos.
+* Inalienables: no pueden transmitirse.
+* Obligatorios: están por encima de la ley, deben ser respetados por todas las personas y estados.
+* Indivisibles: todos están relacionados si alguna se altera afecta a las demás.
 
-## Clasificacion de los derechos humanos
+## Clasificación de los derechos humanos.
 
-* Titulares: son aquellos que poseen ese derecho o se ven beneficiados por el
+* Titulares: son aquellos que poseen ese derecho o se ven beneficiados por el.
 
-* Destinatarios: son las entidades sobre las que recae la obligacion de que se cumplan los derechos
+* Destinatarios: son las entidades sobre las que recae la obligación de que se cumplan los derechos.
 
-* Objeto: es aquello que el derecho busca proteger
+* Objeto: es aquello que el derecho busca proteger.
 
 ## Derechos humanos
 
-> 1° Generacion:
-* surgio entre los siglos XVIII y XIX, busco garantizar las libertades civiles y los derechos politicos.
+> 1° Generación:
+* Surgió entre los siglos XVIII y XIX, busco garantizar las libertades civiles y los derechos políticos.
  
 > > Derechos civiles:
 
-* derechos a la vida
-* derecho a la libertad 
-* derecho a poseer bienes
-* derecho a la seguridad publica
+* Derechos a la vida.
+* Derecho a la libertad. 
+* Derecho a poseer bienes.
+* Derecho a la seguridad publica.
 
-> > Derechos politicos:
+> > Derechos políticos:
 
-* derecho a votar y a ser elegidos
-* derecho a la protesta
+* Derecho a votar y a ser elegidos.
+* Derecho a la protesta.
 
-> 2° Generacion: 
-* se formo entre los siglos XIX y XX,y busco garantizar una mejor calidad de vida para las personas. Son derechos sociales, economicos y culturales.
+> 2° Generación: 
+* Se formo entre los siglos XIX y XX, y busco garantizar una mejor calidad de vida para las personas. Son derechos sociales, económicos y culturales.
 
- > > Derechos economicos, sociales y culturales:
+ > > Derechos económicos, sociales y culturales:
 
-* derecho al trabajo digno
-* derecho a la educacion
-* derechos a la salud
-* derecho a la vivienda adecuada
-* derecho a la alimentacion
+* Derecho al trabajo digno.
+* Derecho a la educación.
+* Derechos a la salud.
+* Derecho a la vivienda adecuada.
+* Derecho a la alimentación.
 
-> 3° Generacion
+> 3° Generación
 
-* entraron en debate en los ultimos años acerca de algunos grupos en particular, con el fin de garantizar una mejor convivencia. Promueven la paz y la solidaridad.
+* Entraron en debate en los últimos años acerca de algunos grupos en particular, con el fin de garantizar una mejor convivencia. Promueven la paz y la solidaridad.
 
 > > Derechos de solidaridad
 
-* derecho a la asistencia humana
-* derecho al desarrollo de la paz
-* derecho al medio ambiente sano
-* derecho a la libre determinacion de los pueblos
+* Derecho a la asistencia humana.
+* Derecho al desarrollo de la paz.
+* Derecho al medio ambiente sano.
+* Derecho a la libre determinación de los pueblos.
 
 ## Libertad
 
-* un valor innato en el hombre
-* es un derecho
-* le permite elegir entre distintas posibilidades
-* tiene limite
-* quien no lo respete recivira un castigo
+* Un valor innato en el hombre.
+* Es un derecho.
+* Le permite elegir entre distintas posibilidades.
+* Tiene limite.
+* Quien no lo respete recibirá un castigo.
 
-##
+## Posturas con respecto a los valores universales
+
+* Relativismo cultural: sostiene que un fenómeno sociocultural solo puede ser comprendido y evaluado en su propio contexto cultural.
+
+* Escepticismo: niega la existencia de valores absolutos.
+
+* Etnocentrismo: considera que el grupo de pertenecía es el centro de todo.
 
  
 
