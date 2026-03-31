@@ -1,4 +1,4 @@
-## Latín
+# Latín
 
 ## El origen del latín
 
