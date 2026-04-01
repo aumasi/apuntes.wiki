@@ -36,7 +36,25 @@
 
 ## El origen de Roma
 
-*  
+* Albalonga: pueblo 
 
+* Numitor rey
 
-  
+* Amulo: metió preso a su hermano y mato a todos sus hijos varones y llevo a Rhea a ser virgen de Vesta   
+
+* Rhea: era una virgen de Vesta ( protegía el fuego de la diosa) ella tuvo dos hijos con Marte
+y para que Amulio no supiera los tiro al rio con una canasta.
+
+* Marte: dios de la guerra
+
+* Loba Lupera: amanto a los gemelos
+
+* Faustulus y Acca Larentia: los encuentra y se los lleva a casa
+
+* Romulo y remo: matan a Amulio y liberan a Numitor, les da dos montes 
+ 
+* Remo -> monte Balentino
+
+* Romulo -> monte Aventino 
+
+* Romulo se vuelve rey y mata a su hermano por desobedecerlo, y después funda roma en honor a su hermano    
