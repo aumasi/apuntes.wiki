@@ -133,7 +133,29 @@
 
 * Originan los vientos alisios en la zona ecuatorial, los vientos polares en la altura latitudes.
 
+# Geografía monse
 
+## Geografía del pasado y actual
+
+* La geografía de hace mas de 3000 años era toda descriptiva y enumerativa. Los exploradores de la Grecia iban describiendo los lugares, los navegadores realizaban catalogas de nombres de los elementos del espacio geográfico, que sirvieron para crear registros en forma de cuadros estadísticos y gráficos, como también de mapas.
+
+* Determinismo geográfico: el concepto de que las personas y sus actividades están determinadas por las condiciones de la naturaleza.
+
+* La geografía moderna intenta estudiar, analizar y explicar las relaciones que se establecen entre la sociedad, sus modificaciones, el lugar en donde esta habita y las causas que originan las problemáticas relacionales con el espacio. 
+
+## Los principios de la geografía
+
+* La localización: indica donde se distribuyen los elementos y hechos geográficas
+
+* La correlación: explica las causas de los hechos geográficos y las relaciones entre las sociedades y el medio "natural"
+
+* La diferencia entre aéreas: contribuyen a reconocer e interpretar los variados paisajes de la Tierra
+
+## El método geográfico
+
+* Observación: por medio de ellas se reconocen elementos. se puede hacer directamente en el terreno o bien a través de mapas, fotogramas imágenes satelitales u otras fuentes de información como material bibliográfico o estadístico.
+
+* Descripción
 
 
 
