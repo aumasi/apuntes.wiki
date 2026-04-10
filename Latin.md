@@ -42,8 +42,7 @@
 
 * Amulo: metió preso a su hermano y mato a todos sus hijos varones y llevo a Rhea a ser virgen de Vesta   
 
-* Rhea: era una virgen de Vesta ( protegía el fuego de la diosa) ella tuvo dos hijos con Marte
-y para que Amulio no supiera los tiro al rio con una canasta.
+* Rhea: era una virgen de Vesta ( protegía el fuego de la diosa) ella tuvo dos hijos con Marte. Amulo ordeno que los pusieran en una canasta en el rio Tiber
 
 * Marte: dios de la guerra
 
