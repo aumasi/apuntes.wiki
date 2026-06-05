@@ -49,6 +49,70 @@
 * Las bebidas azucaradas también deben limitarse, ya que aportan muchas calorías sin valor nutritivo. Reducir el consumo nos ayuda a prevenir enfermedades y a mantener una alimentación mas saludable.
 
 
+# Operaciones del Pensamiento
+
+## Analizar
+
+* Se trata de reconocer los elementos que dividen el objeto de estudio en uniddes mas perqueñas para verlas en detalle.
+
+## Sintetizar
+
+* Quiere decir sumar y reunificar un elemento de conceptos o elementos en una expresion simplicada.
+
+## Definir 
+
+* Es expresar las caracteriasticas esenciales, necesarias y suficientes para que el concepto señale con precision algo.
+
+## Describir
+
+* Presentar las caraceristicas de un fenomeno, objeto, persona, contenido o suceso y exponerlas utilizando palabras o imagenes..
+
+## Exiplicar
+
+* A partir de una idea o concepto se realiza un razonamiento que pone en relacion causas y efectos, hechos y circunstancias, antecedentes y consecuentes, problemas y soluciones respecto de objetos o acontecimientos de tal manera que estos adquieren sentido.
+
+## Clasificar
+
+* Pemite agrupar ojetos, hechos y fenomenos que comparten rasgos en comun.
+
+## Indentificar
+
+* Permite reconocer si un objeto, una relacion o un hecho pertenece o no a un determinado campo o concepto.
+
+## Discriminar
+
+* Inplica reconocer las diferencia y separar las partes o aspectos de un todo.
+
+## Comparar
+
+* Observar atentamente dos o mas objetos, para descubrir sus relaciones, reconociendo tanto sus semenjanzas como sus diferencias.
+
+## Observar
+
+* es orientar los sentidos a una percepcion de los elementos y situaciones que no rodean.
+
+## Secuencia
+
+* Consiste en disponer los objetos o las ideas de acuerdo a un orden determinado.
+
+## Generalizar
+
+* Requiere aplicar una regla estanblecida por reiteracion, principios o formulas en distintas situaciones.
+
+## Interpretar
+
+* Consiste en la atribucion de significados a los datos y/o a los hechos. Toda interpretacion debe ser fundamentada.
+
+## Criticar 
+
+* Es el analisis de datos a fin de utilizarlos para elaborar juicios, fundamentados segun criterios internos y externos.
+
+
+
+
+
+
+
 
 
 
