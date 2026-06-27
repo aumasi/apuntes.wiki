@@ -75,14 +75,17 @@ porque trabajan juntos.
 
 * Cuando comemos, los dientes se encargan de fragmentar el alimento. Las glándulas que se encuentran en la boca producen la saliva que sirve para mesclar y comenzar el proceso de digestión. La lengua mueve esta mescla formando en bolo alimenticio.
 
-* Desde la boca el alimento pasa al esófago atreves de la faringe. El esófago se comunica con en estomago mediante un anillo que puede abrirse y cerrarse  denominado cardias. El estomago posee, en su pared interna, glándulas excretoras que producen el jugo gástrico responsable de la digestión  bioquímica. el bolo alimenticio ahora pasa a llamarse quimo.
+* Desde la boca el alimento pasa al esófago atreves de la faringe. El esófago se comunica con en estomago mediante un anillo que puede abrirse y cerrarse  denominado cardias. El estomago posee, en su pared interna, glándulas excretoras que producen el jugo gástrico responsable de la digestión  bioquímica. El bolo alimenticio ahora pasa a llamarse quimo.
 
-* En la primara  parte del intestino delgado el quimo se mescla con la bilis y el jugo pancreático producidos por el hígado y el páncreas respectivamente. En las paredes del intestino delgado hayo glándulas que fabrican el jugo intestinal y que completan la digestión química de todos los alimentos. Las moléculas resultantes atraviesan las paredes de la ultima parte del intestino delgado y pasan a la sangre y a la linfa atreves de los bellos intestinales.
+* En la primara  parte del intestino delgado el quimo se mescla con la bilis y el jugo pancreático producidos por el hígado y el páncreas. En las paredes del intestino delgado hay glándulas que fabrican el jugo intestinal y que completan la digestión química de todos los alimentos. Las moléculas resultantes atraviesan las paredes de la ultima parte del intestino delgado y pasan a la sangre y a la linfa atreves de los bellos intestinales.
 
-* La linfa transporta los productos de la digestión de las grasas y el resto es transportado por la sangre. 
+* La linfa transporta los productos de la digestión, de las grasas. 
  
-* La sangre transporta las moléculas absorbidas por el  intestino, muchas de las cuales servirán como nutrientes para las células. La energía necesaria necesaria para que las células  realicen funciones vitales se encuentran en forma de moléculas de APT. Estas moléculas se obtienen mediante la materia orgánica, la que forma parte del alimento. Para ello es indispensable que tanto como el oxigeno como los nutrientes  sean transportados a todas las células del cuerpo.
+* La sangre transporta las moléculas absorbidas por el intestino, muchas de las cuales servirán como nutrientes para las células.
+ 
+* Nutrientes: la energía necesaria para que las células  realicen funciones vitales se encuentran en forma de moléculas de APT. Estas moléculas se obtienen mediante la materia orgánica, la que forma parte del alimento. 
 
-* Por otra parte el resto del alimento que no fue absorbido en el intestino delgado pasa al intestino grueso mediante la válvula hidro cecal, allí  se absorbe agua, se aprovechan algunas moléculas mas difíciles de digerir y se elimina los residuos de la digestión de forma de ases. 
-Entonces los nutrientes que obtenemos de los alimentos le permiten a nuestro cuerpo funcionar.                   
+* El resto del alimento que no fue absorbido en el intestino delgado pasa al intestino grueso mediante la válvula hidro cecal, allí  se absorbe agua, se aprovechan algunas moléculas mas difíciles de digerir y se elimina los residuos de la digestión de forma de ases. 
+
+* Entonces los nutrientes que obtenemos de los alimentos le permiten a nuestro cuerpo funcionar.                   
 
