@@ -89,3 +89,41 @@ porque trabajan juntos.
 
 * Entonces los nutrientes que obtenemos de los alimentos le permiten a nuestro cuerpo funcionar.                   
 
+# Caracteristicas de los seres vivos 
+
+## Organizacion y Complejidad
+
+* la celula es la unidad estructural de todos los organismos. 
+
+* organismos unicelulares: cuando estan formada por una celula
+
+* organismos multicelulares cuando estan formadas por muchas celulas 
+
+* La vida se estructura en niveles jerarquicos de organizacion 
+
+## Crecimiento y desarrollo
+
+* El crecimiento es el aumento del tamaño celular, del numero de celulas o de ambas. Puede durar toda la vida o restringirse a cienta etapa.
+
+* Los organismos unicelulares crecen duplicando su tamaño antes de dividirse.
+
+* Los organismos multicelulares pasan por un proceso mas complicado: diferencion y organogenesis. 
+
+* El crecimiento comprende la conversion de materiales adquiridos del medio en moleculas organicas especificas del cuerpo del organismo que las capto
+
+## Metabolismo
+
+* El metabolismo es la suma de todas las reacciones quimicas de la celula que permiten su crecimiento, conservacion y reparacion.
+
+* Anabolico es cuando estas reacciones quimicas permiten transformar sustancias sencillas para formar otras complejas. 
+
+* Catabolismo es desdoblamientode sustancias complejas con liberacion de energia.
+
+## Homeostasis
+
+
+
+
+
+
+
