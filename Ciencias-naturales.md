@@ -121,9 +121,21 @@ porque trabajan juntos.
 
 ## Homeostasis
 
+* Entropia: es una tendencia natural a la perdida del orden de las estructuras organizadas y complejas.
 
+* Homeostasis: es un proceso para mantener la constancia del medio interno del cuerpo. 
 
+## Irritabilidad
 
+* los seres vivos son capaces de detectar y responder a estimulos.
+
+estimolo: elccambio fisico y quimico del medio ambiente, ya sea interno como externo. Todos los organismos responden a los estimulos.
+
+## Reproduccion y herencia
+
+* Aasexual: sin recombinacion de material genetico
+
+* Sexual: con recombinacion de material genetico 
 
 
 
