@@ -88,7 +88,9 @@ porque trabajan juntos.
 * El resto del alimento que no fue absorbido en el intestino delgado pasa al intestino grueso mediante la válvula hidro cecal, allí  se absorbe agua, se aprovechan algunas moléculas mas difíciles de digerir y se elimina los residuos de la digestión de forma de ases. 
 
 * Entonces los nutrientes que obtenemos de los alimentos le permiten a nuestro cuerpo funcionar.                   
+## sistema respitatorio 
 
+* Cuando respiramos el aire entra por los pulmones. Al final de los pulmones estan los alveolos pulmonales, que permite el intercanbio de gases. Estan rodeados por capilares, donde circula la sangre. El oxigeno llega y pasa a los capilares, para que llegue a todas las celulas. Los capilares expulsan el dioxido de carbono que produjieron las celulas. esto se llama hematosis.
 # Caracteristicas de los seres vivos 
 
 ## Organizacion y Complejidad
@@ -137,9 +139,9 @@ estimolo: elccambio fisico y quimico del medio ambiente, ya sea interno como ext
 
 * Sexual: con recombinacion de material genetico 
 
-## sistema respitatorio 
+# Propiedades de la materia
 
-* Cuando respiramos el aire entra por los pulmones. Al final de los pulmones estan los alveolos pulmonales, que permite el intercanbio de gases. Estan rodeados por capilares, donde circula la sangre. El oxigeno llega y pasa a los capilares, para que llegue a todas las celulas. Los capilares expulsan el dioxido de carbono que produjieron las celulas. esto se llama hematosis.
+
 
 
 
