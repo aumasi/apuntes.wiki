@@ -141,6 +141,22 @@ estimolo: elccambio fisico y quimico del medio ambiente, ya sea interno como ext
 
 # Propiedades de la materia
 
+## Solido
+
+* Se caracterizan por tener forma y volumen constante. Se debe a que las particulas que los forman estan unidas por una fuerza de atraccion grande, estan casi fijas.
+
+> Caracteristicas
+
+* resistencia: es cuando un solido soporta mucha fuerza sin romperse
+
+* Flexibilidad: es cuando un solido fexible se doble sin romperse
+
+* fragilidad: es cuando un solido fragil se rompe facilmente sin deformarse
+
+* elasticidad: es cuando un solido recupera su forma despues de haber sido deformado
+
+* dureza: es cuando un solido es dificil de rayar
+
 
 
 
