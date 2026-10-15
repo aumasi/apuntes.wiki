@@ -86,5 +86,49 @@ El tejido con fibras animales se convirtieron el hilos que luego se tejían en t
 
 * Los restos de algunas de las ciudades más antiguas se han encontrado en Turquía, Iraq, Israel, Chipre y Serbia. Otras aldeas neolíticas crecieron cerca de grandes ríos. Los hallazgos arqueológicos muestran que las viviendas aumentaron en número y tamaño, y se construyeron con materiales locales como piedra y barro.
 
+# Neolítico Chatgpt
 
+## La Revolución Neolítica: una economía productiva (ISIS)
+
+* El Neolítico comenzó hace unos 10.000 años. Se desarrollaron la agricultura y la domesticación de plantas. Las nuevas herramientas y el riego mejoraron la producción de alimentos y permitieron almacenarlos.
+
+## La domesticación de animales
+
+* La ganadería permitió obtener carne, leche, lana, pieles y fertilizantes. También se utilizaron algunos animales para realizar trabajos.
+
+## Las aldeas crecen y surgen las jefaturas (ZOE)
+
+* El crecimiento de la población favoreció el comercio y los trabajos colectivos. Surgieron las tribus y las jefaturas, cuyos líderes organizaban la economía, la justicia, las ceremonias y las guerras.
+
+## Relaciones más complejas
+
+* La sociedad se dividió entre dirigentes y trabajadores. Los subordinados producían bienes y entregaban tributos o realizaban trabajos a cambio de protección.
+
+## Una aceleración en los cambios técnicos (MATI)
+
+* Se perfeccionaron las herramientas de piedra, se fabricaron vasijas de barro y se inventaron o difundieron técnicas como la rueda, el tejido y la construcción de embarcaciones.
+## El trabajo con metales
+
+* Hacia el final del Neolítico comenzó a trabajarse el cobre. Más tarde apareció el bronce, una mezcla de cobre y estaño, que permitió fabricar herramientas y armas.
+
+## Los cambios en las creencias (NATY)
+
+* Las comunidades veneraban a la Gran Madre, relacionada con la fertilidad, y a ciertos animales. También enterraban a sus muertos, posiblemente por sus creencias en una vida después de la muerte.
+
+## Las construcciones megalíticas
+
+> Se construyeron monumentos con grandes piedras:
+
+* Menhires: piedras verticales.
+
+* Dólmenes: piedras verticales cubiertas por una horizontal.
+
+* Cromlechs: círculos de piedras.
+
+## De las aldeas a las ciudades: la revolución urbana (JULI)
+
+* Algunas aldeas crecieron hasta convertirse en ciudades. Surgieron grupos dirigentes, sacerdotes, normas y formas de registrar los tributos. La competencia por las tierras y el agua provocó conflictos.
+## La difusión de la vida urbana
+
+* Las primeras ciudades y asentamientos importantes se desarrollaron en distintas regiones, especialmente en el Cercano Oriente. Las viviendas crecieron en número y tamaño, y se construyeron con piedra, barro y otros materiales locales.
 
