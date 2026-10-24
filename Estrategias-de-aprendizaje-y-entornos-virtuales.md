@@ -107,13 +107,30 @@
 
 * Es el analisis de datos a fin de utilizarlos para elaborar juicios, fundamentados segun criterios internos y externos.
 
+# La socialización
 
+* La socialización es el proceso mediante el cual las personas aprenden a vivir en sociedad. Desde que nacemos, aprendemos normas, valores, costumbres y formas de comportarnos con los demás. Esto nos ayuda a convivir y a formar nuestra personalidad.
 
+## Los agentes de socialización
 
+> Los principales agentes de socialización son:
 
+* **La familia:** nos enseña los primeros valores, normas y costumbres.
+* **La escuela:** nos enseña conocimientos, respeto por las reglas y a trabajar en equipo.
+* **Los amigos:** influyen en nuestros gustos, ideas y comportamientos.
+* **Los medios de comunicación y las redes sociales:** nos transmiten información, ideas y formas de pensar.
 
+## Tipos de socialización
 
+> Existen dos tipos principales:
 
+* **Socialización primaria:** ocurre durante la infancia, principalmente en la familia, donde aprendemos las primeras normas y valores.
+
+* **Socialización secundaria:** ocurre cuando nos relacionamos con otros grupos, como la escuela, los amigos y el trabajo.
+
+## Conclusión
+
+* La socialización es fundamental porque nos enseña a vivir con otras personas, respetar las diferencias y formar parte de la sociedad”.
 
 
 
