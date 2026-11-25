@@ -1,1 +1,1 @@
-Estos son apuntes del secundario
+Estos son apuntes de la vida 
