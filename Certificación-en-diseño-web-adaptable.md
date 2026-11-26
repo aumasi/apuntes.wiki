@@ -23,3 +23,9 @@
  HTML por sí solo es suficiente para construir un sitio web. Bueno, la respuesta es: depende. Si estás construyendo un pequeño proyecto de práctica que solo muestra texto e imágenes, HTML por sí solo podría ser suficiente. Sin embargo, si estás creando un sitio web profesional moderno, necesitarás tener HTML, CSS y JavaScript.
 
  HTML es para el contenido y la estructura. CSS es para el estilo. JavaScript es para agregar interactividad a tus páginas web.
+
+## ¿Qué es un atributo?
+
+ Es un valor colocado dentro de la etiqueta de apertura de un elemento HTML. Los atributos proporcionan información adicional sobre el elemento o especifican cómo debe comportarse el elemento. 
+
+## Los atributos href y target
