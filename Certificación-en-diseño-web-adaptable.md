@@ -1,4 +1,5 @@
 # ¿Qué es HTML?
+
 HTML, que significa _HyperText Markup Language_, es un lenguaje de marcado para crear páginas web. Cuando visitas un sitio web y ves contenido como párrafos, títulos, enlaces, imágenes y videos, eso es HTML.
 
 Aquí tienes un pequeño ejemplo usando elementos HTML. Prueba a editar parte del texto en el editor y verás los cambios actualizarse en la ventana de vista previa.
@@ -607,9 +608,13 @@ Además de los atributos src y controls, hay varios otros atributos que mejoran 
 Aquí tienes un ejemplo de cómo usar el atributo loop para reproducir una de las canciones de Quincy Larson titulada "Can't stay down". Para ver el ciclo en acción, habilita el editor interactivo, mueve el cabezal de reproducción cerca del final de la canción y esta se reiniciará una vez que termine.
 
 `<audio`
+
   `src="https://cdn.freecodecamp.org/curriculum/js-music-player/can't-stay-down.mp3"`
+
   `loop`
+
   `controls`
+
 `></audio>`
 
 ## Silenciar audio con el atributo muted
@@ -619,10 +624,15 @@ Otro atributo que puedes usar es el atributo muted. Cuando está presente en el 
 Para escuchar la música, activa el editor interactivo y haz clic en el ícono de volumen en el reproductor de audio.
 
 `<audio`
+
   `src="https://cdn.freecodecamp.org/curriculum/js-music-player/can't-stay-down.mp3"`
+
   `loop`
+
   `controls`
+
   `muted`
+
 `></audio>`
 
 ## Soporte para múltiples formatos de audio
@@ -630,9 +640,13 @@ Para escuchar la música, activa el editor interactivo y haz clic en el ícono d
 En cuanto a los tipos de archivos de audio, hay diferencias en qué navegadores soportan qué tipo. Para acomodar esto, puedes usar elementos source dentro del elemento audio, y el navegador seleccionará la primera fuente que comprenda. Aquí tienes un ejemplo de uso de múltiples elementos source para un elemento audio:
 
 `<audio controls>`
+
   `<source src="audio.ogg" type="audio/ogg" />`
+
   `<source src="audio.wav" type="audio/wav" />`
+
   `<source src="audio.mp3" type="audio/mpeg" />`
+
 `</audio>`
 
 El navegador empezará primero con el tipo ogg, y si no puede reproducir el audio, pasará al siguiente tipo en la lista.
@@ -646,11 +660,17 @@ Agrega el atributo autoplay a la etiqueta de apertura video para que el video se
 **Nota:** El atributo width se está usando aquí para hacer que el video sea más pequeño y se ajuste mejor en la ventana de vista previa. Aprenderás más sobre el atributo width en lecciones futuras.
 
 `<video`
+
   `src="https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4"`
+
   `loop`
+
   `controls`
+
   `muted`
+
   `width="400"`
+
 `></video>`
 
 ## Mostrar una imagen de vista previa con el atributo poster
@@ -658,12 +678,19 @@ Agrega el atributo autoplay a la etiqueta de apertura video para que el video se
 Para el atributo src, o atributo fuente, estamos usando un video llamado "Big Buck Bunny" de archive.org. Si quieres mostrar una imagen mientras el video se descarga, puedes usar el atributo poster. Este atributo no está disponible para elementos audio y es exclusivo del elemento video. Aquí tienes un ejemplo de cómo usar el atributo poster con contenido proporcionado por peach.blender.org.
 
 `<video`
+
   `src="https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4"`
+
   `loop`
+
   `controls`
+
   `muted`
+
   `poster="https://peach.blender.org/wp-content/uploads/title_anouncement.jpg?x11217"`
+
   `width="400"`
+
 `></video>`
 
 ## Soporte para múltiples formatos de video
@@ -671,20 +698,35 @@ Para el atributo src, o atributo fuente, estamos usando un video llamado "Big Bu
 También puedes usar el elemento source dentro de un elemento video, tal como hiciste con el elemento audio. Esto te permite proporcionar el mismo video en múltiples formatos, y el navegador elegirá el primero que pueda reproducir.
 
 `<video`
+
   `controls`
+
   `width="400"`
+
   `poster="https://peach.blender.org/wp-content/uploads/title_anouncement.jpg?x11217"`
+
 `>`
+
   `<source`
+
     `src="https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4"`
+
     `type="video/mp4"`
+
   `/>`
+
   `<source`
+
     `src="https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.webm"`
+
     `type="video/webm"`
+
   `/>`
+
   `Your browser does not support the video tag.`
+
 `</video>`
+
 
 
 
