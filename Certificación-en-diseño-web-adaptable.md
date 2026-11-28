@@ -31,17 +31,17 @@ Aquí hay un ejemplo de un elemento de imagen que es un elemento vacío:
 
 Observa que este elemento de imagen no tiene etiqueta de cierre y no tiene contenido. Los elementos vacíos no pueden tener contenido y solo tienen una etiqueta de inicio.
 
-A veces verás elementos void que usan un _/_ antes del_ >_ así:
+A veces verás elementos void que usan un / antes del> así:
 
 `<img />`
-Aunque muchos formateadores de código como Prettier eligen incluir el _/_ en elementos void, la especificación de HTML indica que la presencia del_ / _"no marca la etiqueta de inicio como autocerrada sino que es innecesaria y no tiene ningún efecto".
+Aunque muchos formateadores de código como Prettier eligen incluir el / en elementos void, la especificación de HTML indica que la presencia del / "no marca la etiqueta de inicio como autocerrada sino que es innecesaria y no tiene ningún efecto".
 
 En el desarrollo real, verás ambas formas, por lo que es importante estar familiarizado con las dos.
 
 ## Atributos de HTML
 Si quieres mostrar una imagen, necesitarás incluir un par de atributos dentro de tu elemento de imagen. Un atributo es un valor especial que se usa para ajustar el comportamiento de un elemento HTML.
 
-Aquí tienes un ejemplo de un elemento de imagen con un atributo src. Actualiza el valor del atributo _src_ a _"https://cdn.freecodecamp.org/curriculum/cat-photo-app/cats.jpg"_ y verás que la imagen cambia a dos gatos durmiendo pacíficamente.
+Aquí tienes un ejemplo de un elemento de imagen con un atributo _src_. Actualiza el valor del atributo _src_ a "https://cdn.freecodecamp.org/curriculum/cat-photo-app/cats.jpg" y verás que la imagen cambia a dos gatos durmiendo pacíficamente.
 
 `<img src="https://cdn.freecodecamp.org/curriculum/cat-photo-app/running-cats.jpg" />`
 
