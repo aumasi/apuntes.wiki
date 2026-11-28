@@ -295,3 +295,111 @@ El elemento section tiene significado semántico sobre el elemento div, que no e
 
 
 
+
+# ¿Qué son los IDs y las clases, y cuándo debes usarlos?
+
+El atributo id añade un identificador único a un elemento HTML.
+
+Aquí tienes un ejemplo de un elemento h1 con un id de title.
+
+Debajo del elemento h1, agrega un elemento h2 con un id establecido en "subtitle". Puedes escribir el texto que quieras para el h2 y verás los cambios en la ventana de vista previa. Para interactuar con el ejemplo, necesitarás habilitar el editor interactivo.
+
+`<h1 id="title">Movie Review Page</h1>`
+
+Puedes hacer referencia al nombre id de title dentro de tu JavaScript o CSS. Aquí tienes un ejemplo de CSS que hace referencia al id de title para cambiar el color del texto a red.
+
+NOTA: Se ha proporcionado algo de CSS para ti en este ejemplo interactivo. No te preocupes por tratar de entender el código CSS porque aprenderás más sobre eso en lecciones futuras. Pero si quieres ver el cambio del color del texto a azul, activa el editor interactivo, haz clic en la pestaña styles.css y cambia color: red; a color: blue;.
+
+`<!DOCTYPE html>`
+`<html lang="en">`
+  `<head>`
+    `<meta charset="utf-8" />`
+    `<meta`
+       `name="viewport"`
+       `content="width=device-width, initial-scale=1.0" />`
+    `<title>Review page Example</title>`
+    `<link rel="stylesheet" href="./styles.css" />`
+  `</head>`
+  `<body>`
+    `<h1 id="title">Movie Review Page</h1>`
+  `</body>`
+`</html>`
+`#title {`
+  `color: red;`
+`}`
+
+El símbolo de almohadilla (#) delante de title indica a la computadora que quieres seleccionar un id con ese valor. Los nombres de id no deben usarse más de una vez y siempre deben ser únicos. Otra cosa a tener en cuenta sobre los valores de id es que no pueden contener espacios. Aquí tienes un ejemplo de cómo aplicar las palabras main y heading a un valor del atributo id:
+
+`<h1 id="main heading">Main heading</h1>`
+
+Los navegadores verán este espacio como parte del id, lo que causará problemas no deseados al momento de aplicar estilos y scripts. Los valores del atributo id solo deben contener letras, dígitos, guiones bajos y guiones.
+
+En contraste con el atributo id, el valor del atributo class no necesita ser único y puede contener espacios.
+
+Aquí tienes un ejemplo de cómo aplicar una clase llamada box a un elemento div.
+
+`<div class="box"></div>`
+
+Si quieres agregar múltiples nombres de clase a un elemento, puedes hacerlo separando los nombres con un espacio. Aquí tienes un ejemplo actualizado aplicando múltiples clases a un elemento div.
+
+`<div class="box red-box"></div>`
+
+Aquí tienes otro ejemplo de cómo aplicar múltiples clases a varios elementos div.
+
+**NOTA:** Se ha proporcionado algo de CSS para ti en este ejemplo interactivo. No te preocupes por tratar de entender el código CSS porque aprenderás más sobre eso en lecciones futuras. Pero si quieres cambiar el color de las cajas primera y tercera, activa el editor interactivo y haz clic en la pestaña styles.css y cambia background-color: red; por background-color: black;.
+
+`<!DOCTYPE html>`
+`<html lang="en">`
+  `<head>`
+    `<meta charset="utf-8" />`
+    `<meta`
+       `name="viewport"`
+       `content="width=device-width, initial-scale=1.0" />`
+    `<title>Colored boxes example</title>`
+    `<link rel="stylesheet" href="./styles.css" />`
+  `</head>`
+  `<body>`
+    `<div class="box red-box"></div>`
+    `<div class="box blue-box"></div>`
+    `<div class="box red-box"></div>`
+    `<div class="box blue-box"></div>`
+  `</body>`
+`</html>`
+`.box {`
+  `width: 100px;`
+  `height: 100px;`
+`}`
+
+`.red-box {`
+  `background-color: red;`
+`}`
+
+`.blue-box {`
+  `background-color: blue;`
+`}`
+
+Entonces, para recapitular, ¿cuándo debes usar un id en lugar de una class? Las clases son mejores para usar cuando quieres aplicar un conjunto de estilos a muchos elementos. Si quieres apuntar a un elemento específico, es mejor usar un id porque esos valores deben ser únicos.
+
+
+
+
+# ¿Cuál es el papel del elemento de script en HTML, y cómo se puede usar para enlazar archivos JavaScript externos?
+
+El elemento script se usa para incrustar código ejecutable. La mayoría de los desarrolladores utilizarán esto para ejecutar código JavaScript. Se utiliza JavaScript para añadir interactividad a sus páginas web. Ejemplos comunes de uso de JavaScript incluyen juegos interactivos, carruseles de imágenes y formularios dinámicos que validan la entrada del usuario en tiempo real.
+
+Aquí tienes un ejemplo de cómo usar el elemento script en un documento HTML. Quita el // que está delante de alert("Welcome to freeCodeCamp"); y deberías ver que aparece una alerta. Para ver las vistas previas, necesitarás activar el editor interactivo.
+
+`<body>`
+  `<script>`
+    `// alert("Welcome to freeCodeCamp");`
+  `</script>`
+`</body>`
+
+Aunque técnicamente puedes escribir todo tu código JavaScript dentro de las etiquetas script, se considera una buena práctica enlazar a un archivo JavaScript externo. Aquí hay un ejemplo de cómo usar el elemento script para enlazar a un archivo JavaScript externo:
+
+`<script src="path-to-javascript-file.js"></script>`
+
+El atributo src se usa aquí para especificar la ubicación de ese archivo JavaScript externo. src significa "source" (fuente). La razón por la que no se recomienda colocar todo tu JavaScript dentro del documento HTML es por la separación de preocupaciones. La separación de preocupaciones es un principio de diseño donde separas tus programas en secciones distintas y cada sección aborda una preocupación distinta. En este caso, queremos separar nuestro código JavaScript de nuestro código HTML.
+
+
+
