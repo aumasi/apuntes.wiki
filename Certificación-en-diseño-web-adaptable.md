@@ -140,17 +140,25 @@ El elemento link debe colocarse dentro del elemento head como se ve en el siguie
 
 `<head>`
   `<meta charset="UTF-8" />`
+
   `<meta name="viewport" content="width=device-width, initial-scale=1.0" />`
+
   `<title>Examples of the link element</title>`
+
   `<link rel="stylesheet" href="./styles.css" />`
+
 `</head>`
 
 A menudo verás múltiples elementos link dentro de un código profesional que enlazan a diferentes hojas de estilo, fuentes e íconos. Aquí tienes un ejemplo de cómo usar el elemento link para enlazar a una fuente externa de Google llamada Playwrite Cuba:
 
 `<link rel="preconnect" href="https://fonts.googleapis.com" />`
+
 `<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />`
+
 `<link`
+
   `href="https://fonts.googleapis.com/css2?family=Playwrite+CU:wght@100..400&display=swap"`
+
   `rel="stylesheet"`
 `/>`
 
@@ -171,17 +179,29 @@ Aprendamos sobre el boilerplate HTML.
 ¿Qué es el código repetitivo de HTML, preguntas? Es como una plantilla lista para tus páginas web. Piénsalo como los cimientos de una casa. Un código repetitivo incluye la estructura básica y los elementos esenciales que todo documento HTML necesita. Te ahorra tiempo y ayuda a que tus páginas estén configuradas correctamente. Aquí tienes un ejemplo:
 
 `<!DOCTYPE html>`
+
 `<html lang="en">`
+
   `<head>`
+
     `<meta charset="UTF-8" />`
+
     `<meta`
+
        `name="viewport"`
+
        `content="width=device-width, initial-scale=1.0" />`
+
     `<title>freeCodeCamp</title>`
+
     `<link rel="stylesheet" href="./styles.css" />`
+
   `</head>`
+
   `<body>`
+
   `</body>`
+
 `</html>`
 
 Analicemos las partes clave de este boilerplate. Primero, está la declaración DOCTYPE:
@@ -191,29 +211,44 @@ Analicemos las partes clave de este boilerplate. Primero, está la declaración 
 Le dice a los navegadores qué versión de HTML estás utilizando. A continuación, viene la etiqueta html:
 
 `<!DOCTYPE html>`
+
 `<html lang="en">`
+
   `<!--All other elements go inside here-->`
+
 `</html>`
 
 Esto envuelve todo tu contenido y puede especificar el idioma de tu página. Dentro de la etiqueta html, encontrarás dos secciones principales, un head y un body:
 
 `<!DOCTYPE html>`
+
 `<html lang="en">`
+
   `<head>`
+
     `<!--Important metadata goes here-->`
+
   `</head>`
+
   `<body>`
+
     `<!--Headings, paragraphs, images, etc. go inside here-->`
+
   `</body>`
+
 `</html>`
 
 La sección head contiene información importante tras bambalinas:
 
 `<head>`
   `<meta charset="UTF-8" />`
+
   `<meta name="viewport" content="width=device-width, initial-scale=1.0" />`
+
   `<title>Document Title Goes Here</title>`
+
   `<link rel="stylesheet" href="./styles.css" />`
+
 `</head>`
 
 Los metadatos de tu sitio, contenidos en elementos meta, tienen detalles sobre cosas como la codificación de caracteres y cómo sitios como Twitter deberían mostrar la vista previa del enlace de tu página. El título de tu sitio, encontrado en el elemento title, determina el texto que aparece en la pestaña o ventana del navegador. Finalmente, generalmente se vinculan las hojas de estilo externas de tu página en la sección head usando elementos link.
@@ -221,8 +256,11 @@ Los metadatos de tu sitio, contenidos en elementos meta, tienen detalles sobre c
 La sección body es donde va todo tu contenido:
 
 `<body>`
+
   `<h1>I am a main title</h1>`
+
   `<p>Example paragraph text</p>`
+
 `</body>`
 
 Ahora, ¿por qué es importante un boilerplate? Asegura que tus páginas estén estructuradas correctamente y funcionen bien en diferentes navegadores. Usar un boilerplate te ayuda a evitar errores comunes y seguir las mejores prácticas. Es un gran punto de partida para cualquier proyecto web. Recuerda, puedes personalizar tu propio boilerplate para adecuarse a tus necesidades. A medida que ganes experiencia, podrías añadir tus propios elementos preferidos o etiquetas meta. Al continuar mejorando tu boilerplate personal, descubrirás que te ahorra tiempo al comenzar nuevos proyectos.
@@ -242,15 +280,25 @@ UTF-8, o UCS Transformation Format 8, es una codificación de caracteres estanda
 Al establecer la codificación de caracteres en UTF-8, se asegurará de que el carácter acentuado "e" (é) se muestre correctamente en la página. Aquí hay un ejemplo de código extendido utilizando la codificación de caracteres UTF-8:
 
 `<!DOCTYPE html>`
+
 `<html lang="en">`
+
   `<head>`
+
     `<meta charset="UTF-8" />`
+
     `<meta name="viewport" content="width=device-width, initial-scale=1.0" />`
+
     `<title>Examples of the UTF-8 encoding</title>`
+
   `</head>`
+
   `<body>`
+
     `<p>Café</p>`
+
   `</body>`
+
 `</html>`
 
 Para cada nuevo proyecto que crees, debes incluir este elemento meta con el atributo charset configurado en UTF-8.
@@ -267,7 +315,9 @@ El elemento div se usa como contenedor para agrupar otros elementos.
 Aquí tienes un ejemplo de un elemento div. Agrega otro elemento párrafo dentro del elemento div y observa los cambios en la ventana de vista previa. Para ver las vistas previas, necesitarás activar el editor interactivo.
 
 `<div>`
+
   `<p>Example paragraph element.</p>`
+
 `</div>`
 
 Principalmente usarás el elemento div cuando quieras agrupar elementos HTML que compartirán un conjunto de estilos CSS. Aprenderás más sobre CSS en futuras lecciones y talleres.
@@ -279,17 +329,29 @@ Por ejemplo, si quieres dividir tu contenido en secciones, entonces el elemento 
 Agrega otro elemento section debajo del primero. Luego, dentro del elemento section, agrega elementos h2 y p. Puedes usar el texto que quieras y verás los cambios en la ventana de vista previa. Para interactuar con el ejemplo, necesitarás habilitar el editor interactivo.
 
 `<section>`
+
   `<h2>Mammals</h2>`
+
   `<p>`
+
     `Mammals are warm-blooded animals with fur or hair. Most give birth to live`
+
     `young.`
+
   `</p>`
+
   `<ul>`
+
     `<li>Lion</li>`
+
     `<li>Elephant</li>`
+
     `<li>Dolphin</li>`
+
   `</ul>`
+
 `</section>`
+
 
 El elemento section tiene significado semántico sobre el elemento div, que no es semántico. La semántica es el significado de palabras o frases en un idioma. En HTML, que es un idioma, los elementos también tienen su propio significado semántico. Esto significa que si usas un elemento section, el navegador captará su significado semántico y sabrá tratarlo como una sección, ya sea en escritorios, móviles o donde sea.
 
@@ -311,21 +373,37 @@ Puedes hacer referencia al nombre id de title dentro de tu JavaScript o CSS. Aqu
 NOTA: Se ha proporcionado algo de CSS para ti en este ejemplo interactivo. No te preocupes por tratar de entender el código CSS porque aprenderás más sobre eso en lecciones futuras. Pero si quieres ver el cambio del color del texto a azul, activa el editor interactivo, haz clic en la pestaña styles.css y cambia color: red; a color: blue;.
 
 `<!DOCTYPE html>`
+
 `<html lang="en">`
+
   `<head>`
+
     `<meta charset="utf-8" />`
+
     `<meta`
+
        `name="viewport"`
+
        `content="width=device-width, initial-scale=1.0" />`
+
     `<title>Review page Example</title>`
+
     `<link rel="stylesheet" href="./styles.css" />`
+
   `</head>`
+
   `<body>`
+
     `<h1 id="title">Movie Review Page</h1>`
+
   `</body>`
+
 `</html>`
+
 `#title {`
+
   `color: red;`
+
 `}`
 
 El símbolo de almohadilla (#) delante de title indica a la computadora que quieres seleccionar un id con ese valor. Los nombres de id no deben usarse más de una vez y siempre deben ser únicos. Otra cosa a tener en cuenta sobre los valores de id es que no pueden contener espacios. Aquí tienes un ejemplo de cómo aplicar las palabras main y heading a un valor del atributo id:
@@ -349,33 +427,57 @@ Aquí tienes otro ejemplo de cómo aplicar múltiples clases a varios elementos 
 **NOTA:** Se ha proporcionado algo de CSS para ti en este ejemplo interactivo. No te preocupes por tratar de entender el código CSS porque aprenderás más sobre eso en lecciones futuras. Pero si quieres cambiar el color de las cajas primera y tercera, activa el editor interactivo y haz clic en la pestaña styles.css y cambia background-color: red; por background-color: black;.
 
 `<!DOCTYPE html>`
+
 `<html lang="en">`
+
   `<head>`
+
     `<meta charset="utf-8" />`
+
     `<meta`
+
        `name="viewport"`
+
        `content="width=device-width, initial-scale=1.0" />`
+
     `<title>Colored boxes example</title>`
+
     `<link rel="stylesheet" href="./styles.css" />`
+
   `</head>`
+
   `<body>`
+
     `<div class="box red-box"></div>`
+
     `<div class="box blue-box"></div>`
+
     `<div class="box red-box"></div>`
+
     `<div class="box blue-box"></div>`
+
   `</body>`
+
 `</html>`
+
 `.box {`
+
   `width: 100px;`
+
   `height: 100px;`
+
 `}`
 
 `.red-box {`
+
   `background-color: red;`
+
 `}`
 
 `.blue-box {`
+
   `background-color: blue;`
+
 `}`
 
 Entonces, para recapitular, ¿cuándo debes usar un id en lugar de una class? Las clases son mejores para usar cuando quieres aplicar un conjunto de estilos a muchos elementos. Si quieres apuntar a un elemento específico, es mejor usar un id porque esos valores deben ser únicos.
@@ -390,9 +492,13 @@ El elemento script se usa para incrustar código ejecutable. La mayoría de los 
 Aquí tienes un ejemplo de cómo usar el elemento script en un documento HTML. Quita el // que está delante de alert("Welcome to freeCodeCamp"); y deberías ver que aparece una alerta. Para ver las vistas previas, necesitarás activar el editor interactivo.
 
 `<body>`
+
   `<script>`
+
     `// alert("Welcome to freeCodeCamp");`
+
   `</script>`
+
 `</body>`
 
 Aunque técnicamente puedes escribir todo tu código JavaScript dentro de las etiquetas script, se considera una buena práctica enlazar a un archivo JavaScript externo. Aquí hay un ejemplo de cómo usar el elemento script para enlazar a un archivo JavaScript externo:
