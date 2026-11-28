@@ -713,7 +713,7 @@ También puedes usar el elemento source dentro de un elemento video, tal como hi
 
     `type="video/mp4"`
 
-  `/>`
+  ``/>``
 
   `<source`
 
@@ -723,7 +723,7 @@ También puedes usar el elemento source dentro de un elemento video, tal como hi
 
   `/>`
 
-  `Your browser does not support the video tag.`
+ `Your browser does not support the video tag.`
 
 `</video>`
 
