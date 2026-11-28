@@ -580,14 +580,16 @@ Hay muchas más propiedades de OG que puede establecer, como description, audio,
 
 Los elementos audio y video te permiten añadir contenido de sonido y video a tus documentos HTML. El elemento audio soporta formatos de audio populares como mp3, wav y ogg. El elemento video soporta formatos mp4, ogg y webm.
 
-Agregar audio con el atributo src
+## Agregar audio con el atributo src
+
 Para incluir contenido de audio en tu página web, puedes usar el elemento audio con el atributo src que apunta a la ubicación de tu archivo de audio.
 
 Como puedes ver en la ventana de vista previa, no aparece nada en la página. Para ver las vistas previas, necesitarás habilitar el editor interactivo.
 
 `<audio src="https://cdn.freecodecamp.org/curriculum/js-music-player/cruising-for-a-musing.mp3"></audio>`
 
-Agregar controles de reproducción con el atributo controls
+## Agregar controles de reproducción con el atributo controls
+
 Si quieres ver el reproductor de audio en la página, entonces puedes agregar el elemento audio con el atributo controls.
 
 Presiona play en la ventana de vista previa para escuchar una de las canciones de Quincy Larson. Para escuchar una canción diferente, cambia el valor de src a "https://cdn.freecodecamp.org/curriculum/js-music-player/never-not-favored.mp3". Para ver las vistas previas, necesitarás habilitar el editor interactivo.
@@ -598,7 +600,8 @@ El atributo controls habilita a los usuarios para gestionar la reproducción de 
 
 **Nota:** Algunos navegadores, como Safari, pueden no mostrar un control de volumen por defecto incluso cuando el atributo controls está presente.
 
-Repetir audio con el atributo loop
+## Repetir audio con el atributo loop
+
 Además de los atributos src y controls, hay varios otros atributos que mejoran la funcionalidad del elemento audio. El atributo loop es un atributo booleano que hace que el audio se reproduzca continuamente.
 
 Aquí tienes un ejemplo de cómo usar el atributo loop para reproducir una de las canciones de Quincy Larson titulada "Can't stay down". Para ver el ciclo en acción, habilita el editor interactivo, mueve el cabezal de reproducción cerca del final de la canción y esta se reiniciará una vez que termine.
@@ -609,7 +612,8 @@ Aquí tienes un ejemplo de cómo usar el atributo loop para reproducir una de la
   `controls`
 `></audio>`
 
-Silenciar audio con el atributo muted
+## Silenciar audio con el atributo muted
+
 Otro atributo que puedes usar es el atributo muted. Cuando está presente en el elemento audio, este atributo booleano inicia el audio en un estado silenciado. Aquí tienes un ejemplo de cómo usar el atributo muted.
 
 Para escuchar la música, activa el editor interactivo y haz clic en el ícono de volumen en el reproductor de audio.
@@ -621,7 +625,8 @@ Para escuchar la música, activa el editor interactivo y haz clic en el ícono d
   `muted`
 `></audio>`
 
-Soporte para múltiples formatos de audio
+## Soporte para múltiples formatos de audio
+
 En cuanto a los tipos de archivos de audio, hay diferencias en qué navegadores soportan qué tipo. Para acomodar esto, puedes usar elementos source dentro del elemento audio, y el navegador seleccionará la primera fuente que comprenda. Aquí tienes un ejemplo de uso de múltiples elementos source para un elemento audio:
 
 `<audio controls>`
@@ -632,7 +637,8 @@ En cuanto a los tipos de archivos de audio, hay diferencias en qué navegadores 
 
 El navegador empezará primero con el tipo ogg, y si no puede reproducir el audio, pasará al siguiente tipo en la lista.
 
-Uso del elemento video
+## Uso del elemento video
+
 Todos los atributos que hemos aprendido hasta ahora también son compatibles con el elemento video. Aquí tienes un ejemplo de cómo usar un elemento video con los atributos loop, controls y muted.
 
 Agrega el atributo autoplay a la etiqueta de apertura video para que el video se reproduzca automáticamente. Para interactuar con el ejemplo, necesitarás habilitar el editor interactivo.
@@ -647,7 +653,8 @@ Agrega el atributo autoplay a la etiqueta de apertura video para que el video se
   `width="400"`
 `></video>`
 
-Mostrar una imagen de vista previa con el atributo poster
+## Mostrar una imagen de vista previa con el atributo poster
+
 Para el atributo src, o atributo fuente, estamos usando un video llamado "Big Buck Bunny" de archive.org. Si quieres mostrar una imagen mientras el video se descarga, puedes usar el atributo poster. Este atributo no está disponible para elementos audio y es exclusivo del elemento video. Aquí tienes un ejemplo de cómo usar el atributo poster con contenido proporcionado por peach.blender.org.
 
 `<video`
@@ -659,7 +666,8 @@ Para el atributo src, o atributo fuente, estamos usando un video llamado "Big Bu
   `width="400"`
 `></video>`
 
-Soporte para múltiples formatos de video
+## Soporte para múltiples formatos de video
+
 También puedes usar el elemento source dentro de un elemento video, tal como hiciste con el elemento audio. Esto te permite proporcionar el mismo video en múltiples formatos, y el navegador elegirá el primero que pueda reproducir.
 
 `<video`
