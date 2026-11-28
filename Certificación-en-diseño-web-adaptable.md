@@ -10,13 +10,19 @@
 
  Lo que distingue una etiqueta de apertura de una de cierre es la barra diagonal (/) colocada inmediatamente después del corchete angular izquierdo en una etiqueta de cierre.
 
+`<p> </p>`
+
 ## Elementos vacíos
 
  Algunos elementos HTML no tienen etiqueta de cierre. Estos se conocen como elementos vacíos.
 
+`<img>`
+
 ## Atributos de HTML
 
  Un atributo es un valor especial que se usa para ajustar el comportamiento de un elemento HTML.
+
+`<img src="https://cdn.freecodecamp.org/curriculum/cat-photo-app/cats.jpg" alt="Two tabby kittens sleeping together on a couch." />`
 
 ## El rol de HTML junto con CSS y JavaScript
 
