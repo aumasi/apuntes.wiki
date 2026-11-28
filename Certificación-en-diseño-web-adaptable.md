@@ -509,3 +509,68 @@ El atributo src se usa aquí para especificar la ubicación de ese archivo JavaS
 
 
 
+
+
+# ¿Cuál es el papel de la Meta Descripción y cómo afecta al SEO?
+
+SEO, o optimización para motores de búsqueda, es una práctica que optimiza las páginas web para que sean más visibles y tengan un mejor posicionamiento en los motores de búsqueda. Una forma de mejorar el SEO de tu sitio es proporcionar una descripción corta para la página web usando el elemento meta. Aquí tienes un ejemplo de cómo usar el elemento meta para establecer una descripción de página para un sitio de jardinería:
+
+`<meta`
+  `name="description"`
+  `content="Discover expert tips and techniques for gardening in small spaces, choosing the right plants, and maintaining a thriving garden."`
+`/>`
+
+Establecer el atributo name como description asegura que los navegadores, motores de búsqueda y otras herramientas web interpreten correctamente estos metadatos. El atributo content es donde colocarás tu descripción. Se recomienda que mantengas tus descripciones cortas y concisas. Esto se debe a que los motores de búsqueda a menudo truncarán la descripción según el diseño de la página de resultados.
+
+Similar a otros tipos de elementos meta, la descripción meta no será visible directamente en la página web. Un lugar donde se puede encontrar la descripción de la página es en el fragmento de resultados de motores de búsqueda. Aquí hay algunos ejemplos de fragmentos de resultados de páginas para el subreddit de FreeCodeCamp y los repositorios de GitHub:
+
+> r/freeCodeCamp: This is the official subreddit for the freeCodeCamp.org community. Learn to
+> code for free together with millions of other people...
+> Our full-stack web development and machine learning curriculum is completely free and self-
+> paced. We have thousands of interactive coding challenges to help you...
+
+En los ejemplos, cada una de las descripciones de página se encuentra justo debajo de los enlaces del sitio. En un par de segundos, los usuarios pueden tener una idea general de qué trata la página y decidir hacer clic en los enlaces para obtener más información.
+
+Aunque las descripciones meta no afectan directamente el posicionamiento de un sitio en los motores de búsqueda, tener una descripción sólida podría resultar en más tráfico hacia tu sitio web.
+
+
+
+
+
+# ¿Cuál es el papel de las etiquetas Open Graph y cómo afectan al SEO?
+
+El protocolo Open Graph le permite controlar cómo aparece el contenido de su sitio web en varias plataformas de redes sociales, como Facebook, LinkedIn y muchas más. Al establecer estas propiedades de Open Graph, puede atraer a los usuarios a querer hacer clic e interactuar con su contenido. Puede establecer estas propiedades a través de una colección de elementos meta dentro de su sección head en HTML.
+
+La primera propiedad de OG importante para incluir sería el title. Aquí hay un ejemplo de cómo establecer el OG title para la página de inicio de freeCodeCamp:
+
+`<meta content="freeCodeCamp.org" property="og:title" />`
+
+Para el atributo property, necesitará especificar que es og:title. El atributo content es donde escribirá el título que desea que aparezca en los sitios de redes sociales.
+
+La siguiente propiedad de OG importante sería el type. Aquí hay un ejemplo de cómo usar el OG type para la página de inicio de freeCodeCamp:
+
+`<meta property="og:type" content="website" />`
+
+La propiedad type se utiliza para representar el tipo de contenido que se comparte en redes sociales. Ejemplos de este contenido incluyen artículos, sitios web, videos o música.
+
+La tercera propiedad de OG importante sería el image. Aquí hay un ejemplo de cómo establecer el OG image para la página de inicio de freeCodeCamp:
+
+`<meta`
+  `content="https://cdn.freecodecamp.org/platform/universal/fcc_meta_1920X1080-indigo.png"`
+  `property="og:image"`
+`/>`
+
+En este ejemplo, la imagen de Open Graph apunta al logotipo de freeCodeCamp. Todas estas imágenes deben tener buena calidad con dimensiones y proporciones adecuadas. La mayoría de las plataformas de redes sociales incluirán criterios para los requisitos de imágenes para ayudarlo a garantizar que su contenido se muestre bien en su sitio. Por ejemplo, la página de documentación de developers.facebook.com indica:
+
+"use imágenes de al menos 1200 por 630 píxeles para la mejor presentación en dispositivos de alta resolución. Al mínimo, debe usar imágenes de 600 por 315 píxeles para mostrar publicaciones de páginas de enlace con imágenes más grandes."
+
+La cuarta propiedad de OG importante sería el url. Aquí hay un ejemplo de cómo establecer el OG url para la página de inicio de freeCodeCamp:
+
+`<meta property="og:url" content="https://www.freecodecamp.org" />`
+
+Hay muchas más propiedades de OG que puede establecer, como description, audio, video y locale. Sin embargo, el Open Graph url, image, type y title son las más importantes para incluir.
+
+¿Entonces, cómo afectan estas propiedades de open graph al posicionamiento en buscadores? Cuando tu contenido se comparte en redes sociales, unas propiedades OG bien diseñadas pueden mejorar la apariencia de tu contenido en los feeds de los usuarios. Esto puede generar tasas de clics más altas, lo que podría indicar a los motores de búsqueda que tu contenido es relevante y atractivo.
+
+
+
