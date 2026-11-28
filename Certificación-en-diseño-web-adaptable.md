@@ -162,3 +162,72 @@ Otro caso de uso común para el elemento link es enlazar a íconos. Aquí hay un
 
 Un favicon, que es la abreviatura de favorite icon, es un ícono pequeño que normalmente se muestra en la pestaña del navegador junto al título del sitio. Muchos sitios web usan un favicon para mostrar el ícono de su marca.
 
+
+
+# ¿Qué es un boilerplate HTML y por qué es importante?
+
+Aprendamos sobre el boilerplate HTML.
+
+¿Qué es el código repetitivo de HTML, preguntas? Es como una plantilla lista para tus páginas web. Piénsalo como los cimientos de una casa. Un código repetitivo incluye la estructura básica y los elementos esenciales que todo documento HTML necesita. Te ahorra tiempo y ayuda a que tus páginas estén configuradas correctamente. Aquí tienes un ejemplo:
+
+`<!DOCTYPE html>`
+`<html lang="en">`
+  `<head>`
+    `<meta charset="UTF-8" />`
+    `<meta`
+       `name="viewport"`
+       `content="width=device-width, initial-scale=1.0" />`
+    `<title>freeCodeCamp</title>`
+    `<link rel="stylesheet" href="./styles.css" />`
+  `</head>`
+  `<body>`
+  `</body>`
+`</html>`
+
+Analicemos las partes clave de este boilerplate. Primero, está la declaración DOCTYPE:
+
+`<!DOCTYPE html>`
+
+Le dice a los navegadores qué versión de HTML estás utilizando. A continuación, viene la etiqueta html:
+
+`<!DOCTYPE html>`
+`<html lang="en">`
+  `<!--All other elements go inside here-->`
+`</html>`
+
+Esto envuelve todo tu contenido y puede especificar el idioma de tu página. Dentro de la etiqueta html, encontrarás dos secciones principales, un head y un body:
+
+`<!DOCTYPE html>`
+`<html lang="en">`
+  `<head>`
+    `<!--Important metadata goes here-->`
+  `</head>`
+  `<body>`
+    `<!--Headings, paragraphs, images, etc. go inside here-->`
+  `</body>`
+`</html>`
+
+La sección head contiene información importante tras bambalinas:
+
+`<head>`
+  `<meta charset="UTF-8" />`
+  `<meta name="viewport" content="width=device-width, initial-scale=1.0" />`
+  `<title>Document Title Goes Here</title>`
+  `<link rel="stylesheet" href="./styles.css" />`
+`</head>`
+
+Los metadatos de tu sitio, contenidos en elementos meta, tienen detalles sobre cosas como la codificación de caracteres y cómo sitios como Twitter deberían mostrar la vista previa del enlace de tu página. El título de tu sitio, encontrado en el elemento title, determina el texto que aparece en la pestaña o ventana del navegador. Finalmente, generalmente se vinculan las hojas de estilo externas de tu página en la sección head usando elementos link.
+
+La sección body es donde va todo tu contenido:
+
+`<body>`
+  `<h1>I am a main title</h1>`
+  `<p>Example paragraph text</p>`
+`</body>`
+
+Ahora, ¿por qué es importante un boilerplate? Asegura que tus páginas estén estructuradas correctamente y funcionen bien en diferentes navegadores. Usar un boilerplate te ayuda a evitar errores comunes y seguir las mejores prácticas. Es un gran punto de partida para cualquier proyecto web. Recuerda, puedes personalizar tu propio boilerplate para adecuarse a tus necesidades. A medida que ganes experiencia, podrías añadir tus propios elementos preferidos o etiquetas meta. Al continuar mejorando tu boilerplate personal, descubrirás que te ahorra tiempo al comenzar nuevos proyectos.
+
+La próxima vez que inicies un nuevo archivo HTML, considera usar un boilerplate. Definitivamente te dará una base sólida sobre la cual construir.
+
+
+
