@@ -116,4 +116,49 @@ Aquí tienes un ejemplo de un elemento de texto input que está deshabilitado po
 
 `<input type="text" disabled>`
 
-HTML tiene muchos atributos que se pueden usar para personalizar el comportamiento y la apariencia de los elementos en una página web. Entender cómo usar los atributos es esencial para crear contenido web interactivo y accesible. En las próximas lecciones, aprenderás sobre más atributos de HTML y cómo usarlos eficazmente en tus proyectos de desarrollo web
+HTML tiene muchos atributos que se pueden usar para personalizar el comportamiento y la apariencia de los elementos en una página web. Entender cómo usar los atributos es esencial para crear contenido web interactivo y accesible. En las próximas lecciones, aprenderás sobre más atributos de HTML y cómo usarlos eficazmente en tus proyectos de desarrollo web.
+
+
+
+# ¿Cuál es el papel del elemento de enlace en HTML y cómo se puede usar para enlazar a hojas de estilo externas?
+
+Aprendamos sobre el elemento link y cómo usarlo para enlazar a hojas de estilo externas.
+
+El elemento link se usa para enlazar a recursos externos como hojas de estilo e íconos del sitio. Aquí está la sintaxis básica para usar el elemento link para un archivo CSS externo:
+
+`<link rel="stylesheet" href="./styles.css" />`
+
+El atributo rel se usa para especificar la relación entre el recurso enlazado y el documento HTML. En esta situación, necesitamos especificar que este recurso enlazado es una stylesheet.
+
+Se considera una buena práctica separar el HTML y CSS en diferentes archivos. Los desarrolladores usarán el elemento link para sus archivos CSS externos en lugar de escribir todo en el documento HTML.
+
+El atributo href se usa para especificar la ubicación del URL para el recurso externo.
+
+El . seguido de una barra diagonal en el ejemplo indica a la computadora que busque en la carpeta o directorio actual el archivo styles.css.
+
+El elemento link debe colocarse dentro del elemento head como se ve en el siguiente ejemplo:
+
+`<head>`
+  `<meta charset="UTF-8" />`
+  `<meta name="viewport" content="width=device-width, initial-scale=1.0" />`
+  `<title>Examples of the link element</title>`
+  `<link rel="stylesheet" href="./styles.css" />`
+`</head>`
+
+A menudo verás múltiples elementos link dentro de un código profesional que enlazan a diferentes hojas de estilo, fuentes e íconos. Aquí tienes un ejemplo de cómo usar el elemento link para enlazar a una fuente externa de Google llamada Playwrite Cuba:
+
+`<link rel="preconnect" href="https://fonts.googleapis.com" />`
+`<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />`
+`<link`
+  `href="https://fonts.googleapis.com/css2?family=Playwrite+CU:wght@100..400&display=swap"`
+  `rel="stylesheet"`
+`/>`
+
+Google Fonts son un conjunto de fuentes personalizables gratuitas y de código abierto que puedes usar dentro de cualquier proyecto. Puedes elegir qué fuentes te gustaría usar y Google te proporcionará el código HTML y CSS necesario. En este ejemplo, el valor preconnect para el atributo rel le dice al navegador que cree una conexión anticipada con el valor especificado en el atributo href. Esto se hace para acelerar los tiempos de carga de estos recursos externos.
+
+Otro caso de uso común para el elemento link es enlazar a íconos. Aquí hay un ejemplo de enlace a un favicon:
+
+`<link rel="icon" href="favicon.ico" />`
+
+Un favicon, que es la abreviatura de favorite icon, es un ícono pequeño que normalmente se muestra en la pestaña del navegador junto al título del sitio. Muchos sitios web usan un favicon para mostrar el ícono de su marca.
+
