@@ -730,3 +730,99 @@ También puedes usar el elemento source dentro de un elemento video, tal como hi
 
 
 
+
+# ¿Cuáles son formas comunes de optimizar los activos de medios?
+
+Hay tres cosas que considerar al usar medios, como imágenes, en tus páginas web: el tamaño, el formato y la compresión.
+
+Hablemos primero del tamaño de tus imágenes. Cuando construyes un sitio web, a menudo das estilo a las imágenes para que se muestren en un tamaño específico. Por ejemplo, podrías tener una imagen que se muestre con una resolución de 640x480. 640 representa el ancho mientras que 480 representa la altura en píxeles. Al preparar tu imagen, quieres escalarla a un tamaño de 640x480 para que coincida con ese estilo. Si sirves una imagen que es 1920x1080 pero la estás estilizando para que sea mucho más pequeña, estás obligando a tus usuarios a descargar datos innecesarios. Una resolución menor resulta en un tamaño de archivo más pequeño.
+
+Lo siguiente a considerar es el formato de archivo. Dos de los formatos de archivo más comunes son PNG y JPG, pero ya no son los formatos más ideales para servir imágenes. A menos que necesites soporte para navegadores antiguos, deberías considerar usar un formato más optimizado, como WEBP o AVIF.
+
+Finalmente, puedes ejecutar algoritmos de compresión en tus imágenes para reducir el tamaño del archivo. Herramientas como pngcrush funcionan bien para formatos sin pérdida como PNG, que pueden comprimirse sin ninguna pérdida de calidad ya que los datos originales pueden reconstruirse perfectamente. Sin embargo, no todos los formatos son sin pérdida. JPG, por ejemplo, usa compresión con pérdida: cada vez que un JPG se vuelve a guardar o re-comprimir, algunos datos de la imagen se descartan permanentemente, lo que resulta en una calidad degradada. Debes tener todo esto en cuenta al seleccionar y preparar imágenes para tus páginas web.
+
+
+
+
+# ¿Cuáles son los diferentes tipos de licencias de imágenes y cómo funcionan?
+
+Las imágenes se consideran propiedad intelectual. Esto significa que están protegidas por regulaciones de derechos de autor, que la mayoría de las veces pertenecen al creador. Por defecto, las imágenes se publican como todos los derechos reservados. El creador, o a veces el editor, posee todos los derechos de autor de la imagen.
+
+Esto significa que no puedes utilizarlas en tu página web a menos que hagas una de tres cosas: obtener permiso por escrito del titular de los derechos de autor, comprar una licencia del titular de los derechos de autor, o incorporar la imagen de manera que se clasifique como uso legítimo.
+
+Ese tercer punto es un poco complicado. El uso legítimo requiere que tu uso de la imagen sea tanto limitado como transformador. Algunos ejemplos de uso legítimo serían comentar o revisar el arte o crear una parodia de la imagen.
+
+Algunas imágenes pueden estar bajo una licencia permisiva, como una licencia Creative Commons, o la licencia BSD que usa freeCodeCamp. Estas imágenes están disponibles para su uso en tu sitio web, pero deberás leer la licencia para comprender las reglas que debes seguir al usar estas imágenes. Por ejemplo, podrías estar obligado a hacer que tu sitio web sea de código abierto, o no se te permitiría modificar la imagen de ninguna manera.
+
+Finalmente, algunas imágenes pueden estar liberadas al dominio público. Una imagen en el dominio público no tiene derechos de autor y es libre de ser usada sin restricciones. Las imágenes específicamente licenciadas bajo la licencia Creative Commons 0 se consideran de dominio público.
+
+La mayoría de los motores de búsqueda te permitirán filtrar los resultados de imágenes por licencia. También existen sitios como Pixabay y Unsplash, que ofrecen imágenes de libre uso. Siempre ten en cuenta los derechos de autor y la licencia cuando uses una imagen en tu sitio web.
+
+
+
+
+
+
+# ¿Qué son los SVG y cuándo deberías usarlos?
+
+Primero, necesitas entender cómo funcionan las imágenes. Los formatos de imagen comunes como PNG y JPG están clasificados como formatos rasterizados. Esto básicamente significa que se basan en píxeles, con los datos rastreando el valor de color en cada píxel.
+
+Una gran desventaja de las imágenes de base rasterizada es que no se amplían bien. Si alguna vez has intentado hacer que un PNG sea más grande, es posible que hayas visto que se pixelaba o desenfocaba.
+
+Un SVG es un tipo diferente de imagen. SVG significa gráfico vectorial escalable. Un gráfico vectorial rastrea datos basados en trazos y ecuaciones para trazar puntos, líneas y curvas. Lo que esto realmente significa es que un gráfico vectorial, como un SVG, se puede escalar a cualquier tamaño sin afectar la calidad.
+
+Los SVG tienen específicamente el beneficio adicional de almacenar datos en XML. Esto significa que puedes usarlos directamente en el código como HTML crudo con el elemento svg. También significa que puedes cambiar el color de la imagen programáticamente.
+
+Para cambiar la carita sonriente a rojo, activa el editor interactivo y cambia fill="yellow" a fill="red".
+
+`<svg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">`
+
+  `<circle cx="50" cy="50" r="45" stroke="black" stroke-width="4" fill="yellow" />`
+
+  `<circle cx="35" cy="40" r="5" fill="black" />`
+
+  `<circle cx="65" cy="40" r="5" fill="black" />`
+
+  `<path d="M35 65 Q50 80 65 65" stroke="black" stroke-width="4" fill="transparent" />`
+
+`</svg>`
+
+Aquí están los elementos básicos para el ejemplo:
+
+El elemento svg es el contenedor de todo el dibujo. Establece el espacio donde aparecen todas las formas. Todo lo que quieras dibujar con SVG, como círculos, líneas o caminos, va dentro del elemento svg.
+El elemento circle se usa para crear la cara y los ojos. Un círculo grande forma la cara amarilla, y dos círculos más pequeños hacen los ojos.
+El elemento path se usa para dibujar la sonrisa. Crea una línea curva para la boca.
+Cada elemento SVG tiene atributos que controlan su apariencia y posición dentro del área de dibujo.
+Aquí tienes algunos ejemplos más. Para cambiar el color de cualquiera de los ejemplos, actualiza el valor del atributo fill a cualquier color nombrado como red, green, blue, yellow, etc.
+
+`<!-- Star Icon -->`
+
+`<svg width="50" height="50" viewBox="0 0 24 24" fill="gold" xmlns="http://www.w3.org/2000/svg">`
+
+  `<path d="M12 2L14.9 8.6L22 9.3L17 14.1L18.3 21.2L12 17.8L5.7 21.2L7 14.1L2 9.3L9.1 8.6L12 2Z"/>`
+
+`</svg>`
+
+`<!-- Heart Icon -->`
+
+`<svg width="50" height="50" viewBox="0 0 24 24" fill="crimson" xmlns="http://www.w3.org/2000/svg">`
+
+  `<path d="M12 21.35L10.55 20.03C5.4 15.36 2 12.28 2 8.5C2 6 4 4 6.5 4C8 4 9.5 4.8 10.5 6.09C11.5 4.8 13 4 14.5 4C17 4 19 6 19 8.5C19 12.28 15.6 15.36 10.45 20.04L12 21.35Z"/>`
+
+`</svg>`
+
+`<!-- Checkmark Icon -->`
+
+`<svg width="50" height="50" viewBox="0 0 24 24" fill="green" xmlns="http://www.w3.org/2000/svg">`
+
+  `<path d="M20.29 5.71L9 17L3.71 11.71L5.12 10.29L9 14.17L18.88 4.29L20.29 5.71Z"/>`
+
+`</svg>`
+
+¿Entonces cuándo querrías usar un SVG? Un gran caso de uso es para íconos. Si quieres crear viñetas personalizadas o agregar íconos a tus enlaces para representar plataformas de redes sociales, usar SVG es la mejor opción. Una de las bibliotecas de íconos más populares, Font Awesome, usa imágenes SVG para sus íconos. Los SVG también son ideales para logotipos de páginas web porque se escalan perfectamente. Te permiten adaptar tu diseño a cualquier diseño responsivo que necesites. La próxima vez que tengas un SVG localmente, trata de abrirlo con un editor de texto y juega con el código.
+
+
+
+
+
+
