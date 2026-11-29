@@ -852,9 +852,9 @@ Activa el editor interactivo y prueba a jugar con el mapa mismo haciendo zoom in
 
   `height="200"`
 
-  `src="https://www.openstreetmap.org/export/embed.html?
+  `src="https://www.openstreetmap.org/export/embed.html?`
 
-bbox=-0.004017949104309083%2C51.47612752641776%2C0.00030577182769775396%2C51.478569861898606&amp;layer=mapnik">`
+`bbox=-0.004017949104309083%2C51.47612752641776%2C0.00030577182769775396%2C51.478569861898606&amp;layer=mapnik">`
 
 `</iframe>`
 
@@ -866,3 +866,73 @@ Hay otros elementos reemplazados, como video y embed. Y algunos elementos se com
 
 Este tipo de input se considera un elemento reemplazado, pero otros tipos de input como text o email no son elementos reemplazados.
 
+
+
+
+# ¿Cómo se incrustan vídeos en su página usando el elemento iframe?
+
+En una lección anterior, se te presentó por primera vez el elemento iframe. En esta lección, aprenderás más sobre cómo trabajar con el elemento iframe. Este elemento representa un marco en línea. Es un elemento en línea que se usa para incrustar otro contenido HTML directamente dentro de la página HTML. Ese contenido HTML podría ser un video, un mapa, otro elemento HTML o incluso otras páginas web.
+
+Aquí tienes un ejemplo de cómo insertar un curso popular de freeCodeCamp desde YouTube. Para ver un video diferente, activa el editor interactivo y cambia el valor de src por un video de tu elección.
+
+`<iframe`
+
+  `width="400"`
+
+  `height="400"`
+
+  `src="https://www.youtube.com/embed/PkZNo7MFNFg?si=-UBVIUNM3csdeiWF"`
+
+  `title="Learn JavaScript - Full Course for Beginners (YouTube video)"`
+
+  `allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"`
+
+  `referrerpolicy="strict-origin-when-cross-origin"`
+
+  `allowfullscreen`
+
+`></iframe>`
+
+El atributo src especifica la URL de la página que desea incrustar. El atributo width especifica el ancho del iframe. El atributo height especifica la altura del iframe. El atributo allowfullscreen permite al usuario mostrar el iframe en modo de pantalla completa. También es una buena práctica especificar un atributo title para el iframe, ya que es importante para la accesibilidad.
+
+El atributo allow, por otro lado, te permite definir qué puede o no puede hacer un iframe. Esto se llama una lista de permisos. En el ejemplo anterior, agregar clipboard-write permite que la página incrustada escriba elementos en tu portapapeles. Los elementos en una lista de permisos pueden separarse por punto y coma o espacios, y ambos pueden usarse juntos.
+
+Tenga en cuenta que el video puede provenir de cualquier lugar. No tiene que provenir de servicios de video como YouTube y Vimeo.
+
+No olvides que también puedes insertar un mapa, otra página web o HTML directo dentro del elemento iframe. Aquí tienes un ejemplo de un mapa insertado.
+
+Intenta interactuar con el mapa haciendo zoom dentro y fuera.
+
+`<h1>A Map from Openstreetmap.org Embedded with the iframe Element</h1>`
+
+`<iframe`
+
+  `width="425"`
+
+  `height="350"`
+
+ `src="https://www.openstreetmap.org/export/embed.html?`
+
+`bbox=3.006134033203125%2C6.150112578753815%2C3.6357879638671875%2C6.749850810550778&amp;layer=mapnik"`
+
+  `title="Map of Lagos area, Nigeria"`
+
+  `style="border: 1px solid black"`
+
+`>`
+
+`</iframe>`
+
+`<br />`
+
+`<small>`
+
+  `<a href="https://www.openstreetmap.org/#map=11/6.4501/3.3210">`
+
+    `View Larger Map`
+
+  `</a>`
+
+`</small>`
+
+Si quieres incrustar HTML directo dentro del elemento iframe, tienes que usar el atributo srcdoc en lugar de src.
