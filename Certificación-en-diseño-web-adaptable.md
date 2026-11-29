@@ -824,5 +824,45 @@ Aquí tienes algunos ejemplos más. Para cambiar el color de cualquiera de los e
 
 
 
+# ¿Qué son los Elementos Reemplazados y cuáles son algunos ejemplos?
 
+Un elemento reemplazado es un elemento cuyo contenido está determinado por un recurso externo en lugar de por CSS mismo. CSS, o hojas de estilo en cascada, se usa para agregar estilos a una página web. Ejemplos comunes de elementos reemplazados incluyen los elementos image, iframe y video.
+
+Con los elementos reemplazados, puedes controlar la posición o el diseño de un elemento. Pero tu CSS no puede modificar directamente el contenido de ese elemento. Esto puede explicarse mejor con algunos ejemplos. Considera el elemento image, que incrusta una imagen en tu página web:
+
+`<img src="example-img-url" alt="Descriptive text goes here">`
+
+El elemento en sí es reemplazado por el objeto externo: la imagen. Tu CSS puede controlar aspectos como la posición de la imagen o aplicar un filtro, pero no puedes modificar realmente la imagen. Un ejemplo más completo podría ser el elemento iframe, que incrusta un sitio externo en tu página web.
+
+Aquí tienes un ejemplo de uso del elemento iframe para un video popular de YouTube en el canal de freeCodeCamp. Si quieres ver diferentes videos en la ventana de vista previa, cambia el valor del atributo src por un video de tu elección. Para ver las vistas previas, necesitarás habilitar el editor interactivo.
+
+**NOTA:** No te preocupes por los atributos adicionales mencionados en el ejemplo interactivo como referrerpolicy y allowfullscreen. Aprenderás más sobre cómo trabajar con elementos iframe en un taller futuro.
+
+`<iframe width="400" height="200" src="https://www.youtube.com/embed/u43gJJrVa1I?si=BoDW_puFsy8OEr_Z" title="Professional Cloud Architect Certification Course – Pass the Exam! (YouTube video)" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`
+
+Otros ejemplos comunes de usar el elemento iframe serían para insertar mapas en la página. Aquí tienes un ejemplo de un mapa insertado.
+
+Activa el editor interactivo y prueba a jugar con el mapa mismo haciendo zoom in/out.
+
+`<iframe`
+
+  `title="Map of the Royal Observatory, Greenwich, London"`
+
+  `width="300"`
+
+  `height="200"`
+
+  `src="https://www.openstreetmap.org/export/embed.html?
+
+bbox=-0.004017949104309083%2C51.47612752641776%2C0.00030577182769775396%2C51.478569861898606&amp;layer=mapnik">`
+
+`</iframe>`
+
+El elemento en sí es reemplazado por el objeto externo: el sitio. Su CSS puede cambiar la posición del sitio incrustado, pero no puede modificar el contenido del sitio. Para profundizar un poco más, si el sitio incrustado tiene un elemento h1, su CSS no podría estilizar ese elemento h1. No puede cambiar el tamaño, el color de la fuente, etc.
+
+Hay otros elementos reemplazados, como video y embed. Y algunos elementos se comportan como elementos reemplazados en circunstancias específicas. Aquí hay un ejemplo de un elemento input con el atributo type configurado en image:
+
+`<input type="image" alt="Descriptive text goes here" src="example-img-url">`
+
+Este tipo de input se considera un elemento reemplazado, pero otros tipos de input como text o email no son elementos reemplazados.
 
