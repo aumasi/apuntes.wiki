@@ -1,7 +1,9 @@
 # Conceptos Básicos de HTML
 
 **Rol de HTML:** HTML representa el contenido y la estructura de la página web.
+
 **Elementos HTML:** Los elementos son los bloques de construcción de un documento HTML. Representan títulos, párrafos, enlaces, imágenes y más. La mayoría de los elementos HTML consisten en una etiqueta de apertura (<elementName>) y una etiqueta de cierre (</elementName>).
+
 Esta es la sintáxis básica:
 
 `<elementName>Content goes here</elementName>`
