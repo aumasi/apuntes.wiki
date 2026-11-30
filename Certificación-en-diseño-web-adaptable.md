@@ -950,6 +950,7 @@ Esta es la sintáxis básica:
 `<elementName>Content goes here</elementName>`
 
 **Elementos Vacíos:** Los elementos vacíos no pueden tener contenido y solo tienen una etiqueta de inicio. Los ejemplos incluyen elementos img y meta.
+
 `<img>`
 `<meta>`
 Es común ver bases de código que incluyen una barra inclinada / dentro del elemento vacío. Ambos son aceptables:
