@@ -953,6 +953,7 @@ Esta es la sintáxis básica:
 
 `<img>`
 `<meta>`
+
 Es común ver bases de código que incluyen una barra inclinada / dentro del elemento vacío. Ambos son aceptables:
 
 `<img>`
@@ -973,10 +974,15 @@ Un atributo booleano es un atributo que puede estar presente o ausente en una et
 **Elementos de Encabezado:** Hay seis elementos de encabezado en HTML. Los elementos de encabezado h1 a h6 se utilizan para indicar la importancia del contenido por debajo de ellos. Entre menor sea el número, el contenido será más importante, por lo tanto, el elemento h2 es menos importante que el elemento h1.
 
 `<h1>most important heading element</h1>`
+
 `<h2>second most important heading element</h2>`
+
 `<h3>third most important heading element</h3>`
+
 `<h4>fourth most important heading element</h4>`
+
 `<h5>fifth most important heading element</h5>`
+
 `<h6>least important heading element</h6>`
 
 **Elementos de Párrafo:** Se utiliza para párrafos en una página web.
@@ -990,22 +996,32 @@ Un atributo booleano es un atributo que puede estar presente o ausente en una et
 **Elemento body:** Este elemento se utiliza para representar el contenido del documento HTML.
 
 `<body>`
+
   `<h1>CatPhotoApp</h1>`
+
   `<p>This is a paragraph element.</p>`
+
 `</body>
+
 `
 **Elementos section:** Este elemento se utiliza para dividir el contenido en secciones más pequeñas.
 
 `<section>`
+
   `<h2>About Me</h2>`
+
  ` <p>Hi, I am Jane Doe and I am a web developer.</p>`
+
 `</section>`
 
 **Elementos div:** Este elemento es un elemento HTML genérico que no tiene significado semántico. Se utiliza como un contenedor genérico para contener otros elementos HTML.
 
 `<div>`
+
   `<h1>I am a heading</h1>`
+
   `<p>I am a paragraph</p>`
+
 `</div>`
 
 **Elementos de Anclaje (a):** Estos elementos se utilizan para aplicar enlaces a una página web. El atributo href se utiliza para especificar a dónde debe ir el enlace cuando el usuario hace clic en él.
@@ -1015,17 +1031,25 @@ Un atributo booleano es un atributo que puede estar presente o ausente en una et
 **Elementos de Lista Desordenada (ul) y Ordenada (ol):** Para crear una lista con viñetas de elementos, debe usar el elemento ul con uno o más elementos li anidados en su interior como este:
 
 `<ul>`
+
   `<li>catnip</li>`
+
   `<li>laser pointers</li>`
+
   `<li>lasagna</li>`
+
 `</ul>`
 
 Para crear una lista ordenada de elementos, debe usar el elemento ol:
 
 `<ol>`
+
   `<li>flea treatment</li>`
+
   `<li>thunder</li>`
+
   `<li>other cats</li>`
+
 `</ol>`
 
 **Elemento de Énfasis (em):** Se utiliza para poner énfasis en un pedazo de texto.
@@ -1035,14 +1059,19 @@ Para crear una lista ordenada de elementos, debe usar el elemento ol:
 **Elemento de Fuerte Importancia (strong):** Este elemento se utiliza para poner énfasis fuerte en el texto para indicar un sentido de urgencia y seriedad.
 
 `<p>`
+
  ` <strong>Important:</strong> Before proceeding, make sure to wear your safety goggles.`
+
 `</p>`
 
 **Elementos figure y figcaption:** El elemento figure se utiliza para agrupar contenido como imágenes y diagramas. El elemento figcaption se utiliza para representar una leyenda para ese contenido dentro del elemento figure.
 
 `<figure>`
+
   `<img src="https://cdn.freecodecamp.org/curriculum/cat-photo-app/cats.jpg" alt="Two tabby kittens sleeping together on a couch.">`
+
   `<figcaption>Cats <strong>hate</strong> other cats.</figcaption>`
+
 `</figure>`
 
 **Elemento main:** Este elemento se utiliza para representar el contenido principal de una página web.
@@ -1050,9 +1079,13 @@ Para crear una lista ordenada de elementos, debe usar el elemento ol:
 **Elemento footer:** Este elemento se coloca en la parte inferior del documento HTML y generalmente contiene información de derechos de autor y otros enlaces importantes de la página.
 
 `<footer>`
+
  `<p>`
+
    ` No Copyright - <a href="https://www.freecodecamp.org">freeCodeCamp.org</a>`
+
   `</p>`
+
 `</footer>`
 
 **Elemento button:** Este elemento se usa para crear un botón clicable.
@@ -1076,6 +1109,7 @@ Los nombres de id no pueden tener espacios. Si tu nombre de id contiene varias p
 A diferencia de los IDs, puede reutilizar el mismo nombre de clase a lo largo del documento HTML. El valor para class también puede tener espacios como este:
 
 `<div class="box red-box"></div>`
+
 `<div class="box blue-box"></div>`
 
 ## Caracteres Especiales y Enlaces
@@ -1093,9 +1127,13 @@ El atributo rel se usa para especificar la relación entre el recurso enlazado y
 **Elemento script:** Este elemento se utiliza para incrustar código ejecutable.
 
 `<body>`
+
   `<script>`
+
     `alert("Welcome to freeCodeCamp");`
+
   `</script>`
+
 `</body>`
 
 Aunque técnicamente puedes escribir todo tu código JavaScript dentro de las etiquetas script, se considera una mejor práctica enlazar a un archivo JavaScript externo. Aquí hay un ejemplo de cómo usar el elemento script para enlazar a un archivo JavaScript externo:
@@ -1109,15 +1147,25 @@ El atributo src se usa aquí para especificar la ubicación de ese archivo JavaS
 **Plantilla de HTML:** Esta es una plantilla que incluye la estructura básica y los elementos esenciales que todo documento HTML necesita.
 
 <!DOCTYPE html>
+
 <html lang="en">
+
   <head>
+
     <meta charset="utf-8" />
+
     <title>freeCodeCamp</title>
+
     <link rel="stylesheet" href="./styles.css" />
+
   </head>
+
   <body>
+
     <!--Headings, paragraphs, images, etc. go inside here-->
+
   </body>
+
 </html>
 
 **DOCTYPE:** Esto se usa para indicar a los navegadores qué versión de HTML estás usando.
@@ -1139,8 +1187,11 @@ El atributo src se usa aquí para especificar la ubicación de ese archivo JavaS
 **Elemento Meta (description):** Se usa para proporcionar una descripción corta de la página web y mejorar el SEO.
 
 `<meta`
+
   `name="description"`
+
  ` content="Discover expert tips and techniques for gardening in small spaces, choosing the right plants, and maintaining a thriving garden."`
+
 `/>`
 
 **Etiquetas Open Graph:** El protocolo open graph te permite controlar cómo aparece el contenido de tu sitio web en varias plataformas de redes sociales, como Facebook, LinkedIn y muchas más. Al establecer estas propiedades open graph, puedes atraer a los usuarios para que quieran hacer clic e interactuar con tu contenido. Puedes establecer estas propiedades mediante una colección de elementos meta dentro de la sección head de tu HTML.
@@ -1156,8 +1207,10 @@ El atributo src se usa aquí para especificar la ubicación de ese archivo JavaS
 **Propiedad og:image:** Se utiliza para establecer la imagen que se muestra para las publicaciones en redes sociales.
 
 `<meta`
+
   `content="https://cdn.freecodecamp.org/platform/universal/fcc_meta_1920X1080-indigo.png"`
   `property="og:image"`
+
 `/>`
 
 **Propiedad og:url:** Se utiliza para establecer la URL a la que los usuarios harán clic para las publicaciones en redes sociales.
@@ -1173,10 +1226,15 @@ Elementos reemplazados: Un elemento reemplazado es un elemento cuyo contenido es
 Puede incluir el atributo allowfullscreen que permite al usuario mostrar el iframe en modo de pantalla completa.
 
 `<iframe`
+
   `src="video-url"`
+
   `width="width-value"`
+
   `height="height-value"`
+
   `allowfullscreen`
+
 `></iframe>`
 
 Para incrustar un video dentro de un iframe puede copiarlo directamente desde servicios de video populares como YouTube y Vimeo, o definirlo usted mismo con el atributo src apuntando a la URL de ese video. Aquí hay un ejemplo de incrustado de un curso popular de freeCodeCamp desde YouTube:
@@ -1184,13 +1242,21 @@ Para incrustar un video dentro de un iframe puede copiarlo directamente desde se
 `<h1>A freeCodeCamp YouTube Video Embedded with the iframe Element</h1>`
 
 `<iframe`
+
   `width="560"`
+
   `height="315"`
+
   `src="https://www.youtube.com/embed/PkZNo7MFNFg?si=-UBVIUNM3csdeiWF"`
+
  `title="YouTube video player"`
+
   `allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"`
+
   `referrerpolicy="strict-origin-when-cross-origin"`
+
  `allowfullscreen`
+
 `></iframe>`
 
 Hay otros elementos reemplazados, como video y embed. Y algunos elementos se comportan como elementos reemplazados bajo circunstancias específicas. Aquí tienes un ejemplo de un elemento input con el atributo type establecido en image:
@@ -1222,46 +1288,71 @@ El atributo controls permite a los usuarios gestionar la reproducción de audio,
 **Atributo loop:** El atributo loop es un atributo booleano que hace que el audio se reproduzca continuamente.
 
 `<audio`
+
   `src="https://cdn.freecodecamp.org/curriculum/js-music-player/can't-stay-down.mp3"`
+
   `loop`
+
   `controls`
+
 `></audio>`
 
 **Atributo muted:** Cuando está presente en el elemento audio, el atributo booleano muted iniciará el audio en estado silenciado.
 
 `<audio`
+
   `src="https://cdn.freecodecamp.org/curriculum/js-music-player/can't-stay-down.mp3"`
+
   `loop`
+
   `controls`
+
   `muted`
+
 `></audio>`
 
 **Elemento source:** Cuando se trata de tipos de archivos de audio, existen diferencias en qué navegadores soportan qué tipo. Para acomodar esto, puedes usar elementos source dentro del elemento audio, y el navegador seleccionará la primera fuente que comprenda. Aquí tienes un ejemplo de uso de múltiples elementos source para un elemento audio:
 
 `<audio controls>`
+
   `<source src="audio.ogg" type="audio/ogg" />`
+
   `<source src="audio.wav" type="audio/wav" />`
+
   `<source src="audio.mp3" type="audio/mpeg" />`
+
 `</audio>`
 
 Todos los atributos que hemos aprendido hasta ahora también son compatibles en el elemento video. Aquí tienes un ejemplo de uso de un elemento video con los atributos loop, controls y muted:
 
 `<video`
+
   `src="https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4"`
+
   `loop`
+
  ` controls`
+
   `muted`
+
 `></video>`
 
 **Atributo poster:** Si desea mostrar una imagen mientras el video se está descargando, puede usar el atributo poster. Este atributo no está disponible para elementos audio y es único para el elemento video.
 
 `<video`
+
   `src="https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4"`
+
   `loop`
+
   `controls`
+
   `muted`
+
   `poster="https://peach.blender.org/wp-content/uploads/title_anouncement.jpg?x11217"`
+
   `width="620"`
+
 `></video>`
 
 ## Tipos de atributo target
@@ -1291,22 +1382,30 @@ Todos los atributos que hemos aprendido hasta ahora también son compatibles en 
 **Sintaxis de Ruta:** Hay tres sintaxis clave que conocer. Primero es la barra, que puede ser una barra invertida (\) o una barra diagonal (/) dependiendo de tu sistema operativo. La segunda es el punto único (.). Y finalmente, tenemos el doble punto (..). La barra es conocida como el "separador de rutas". Se utiliza para indicar una separación en el texto entre nombres de carpetas o archivos. Un solo punto señala el directorio actual, y dos puntos señalan el directorio padre.
 
 > public/index.html
+
 > ./favicon.ico
+
 > ../src/index.css
+
 
 **Ruta absoluta:** Una ruta absoluta es una ruta completa a un recurso dentro de un sistema de archivos. Comienza desde el directorio raíz, incluye todos los demás directorios y finalmente el nombre y la extensión del archivo. El "directorio raíz" se refiere al directorio o carpeta de nivel superior en una jerarquía.
 
 **URL absoluta:** Una URL absoluta se basa en la ruta absoluta para recursos en la web. Además de la ruta, incluye el protocolo, que puede ser http, https o file, y el nombre de dominio. Aquí tienes un ejemplo de una URL absoluta que enlaza al logo de freeCodeCamp:
 
 `<a href="https://design-style-guide.freecodecamp.org/img/fcc_secondary_small.svg">`
+
   `View fCC Logo`
+
 `</a>`
 
 **Ruta Relativa:** Una ruta relativa especifica la ubicación de un archivo en relación con el directorio del archivo actual. No incluye el protocolo ni el nombre de dominio, haciéndolo más corto y más flexible para enlaces internos dentro del mismo sitio web. Aquí tienes un ejemplo de cómo enlazar a la página about.html desde la página contact.html, ambas en la misma carpeta:
 
 `<p>`
+
   `Read more on the`
+
   `<a href="about.html">About Page</a>`
+
 `</p>`
 
 ## Estados de enlace
