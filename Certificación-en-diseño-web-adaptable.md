@@ -128,7 +128,9 @@ Para crear una lista ordenada de elementos, debe usar el elemento ol:
 Los nombres de id no pueden tener espacios. Si tu nombre de id contiene varias palabras, puedes usar guiones o guiones bajos entre las palabras así:
 
 `<div id="red-box"></div>`
-`Clases: Las clases se utilizan para agrupar elementos para estilo y comportamiento.`
+
+**Clases:** Las clases se utilizan para agrupar elementos para estilo y comportamiento.`
+
 `<div class="box"></div>`
 
 A diferencia de los IDs, puede reutilizar el mismo nombre de clase a lo largo del documento HTML. El valor para class también puede tener espacios como este:
@@ -188,7 +190,8 @@ El atributo src se usa aquí para especificar la ubicación de ese archivo JavaS
 
 **Elemento title:** Este elemento se usa para establecer el texto que aparece en la pestaña o ventana del navegador.
 Codificación de caracteres UTF-8: UTF-8, o UCS Transformation Format 8, es una codificación de caracteres estandarizada y ampliamente usada en la web. La codificación de caracteres es el método que usan las computadoras para almacenar caracteres como datos. El atributo charset se usa dentro de un elemento meta para establecer la codificación de caracteres a UTF-8.
-SEO y Compartición Social
+
+## SEO y Compartición Social
 
 **SEO:** La optimización para motores de búsqueda es una práctica que optimiza las páginas web para que sean más visibles y tengan mejor posicionamiento en los motores de búsqueda.
 
