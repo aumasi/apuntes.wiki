@@ -263,7 +263,8 @@ Hay otros elementos reemplazados, como video y embed. Y algunos elementos se com
 **Licencias de imágenes:** Una imagen en dominio público no tiene derechos de autor y es libre para usarse sin restricciones. Las imágenes licenciadas específicamente bajo la licencia Creative Commons 0 se consideran dominio público. Algunas imágenes pueden estar bajo una licencia permisiva, como una licencia Creative Commons o la licencia BSD que usa freeCodeCamp.
 
 **SVGs:** Los gráficos vectoriales escalables (SVG) rastrean datos basados en rutas y ecuaciones para trazar puntos, líneas y curvas. Esto significa que un gráfico vectorial, como un SVG, puede escalarse a cualquier tamaño sin afectar la calidad.
-Integración Multimedia
+
+## Integración Multimedia
 
 **Elementos audio y video:** Los elementos audio y video permiten añadir contenido de sonido y video a sus documentos HTML. El elemento audio soporta formatos de audio populares como mp3, wav y ogg. El elemento video soporta formatos mp4, ogg y webm.
 
