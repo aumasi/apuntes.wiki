@@ -189,7 +189,8 @@ El atributo src se usa aquí para especificar la ubicación de ese archivo JavaS
 **Elementos meta:** Estos elementos representan los metadatos de tu sitio. Contienen detalles sobre cosas como la codificación de caracteres y cómo sitios como Twitter deben previsualizar el enlace de tu página, entre otros.
 
 **Elemento title:** Este elemento se usa para establecer el texto que aparece en la pestaña o ventana del navegador.
-Codificación de caracteres UTF-8: UTF-8, o UCS Transformation Format 8, es una codificación de caracteres estandarizada y ampliamente usada en la web. La codificación de caracteres es el método que usan las computadoras para almacenar caracteres como datos. El atributo charset se usa dentro de un elemento meta para establecer la codificación de caracteres a UTF-8.
+
+**Codificación de caracteres UTF-8:** UTF-8, o UCS Transformation Format 8, es una codificación de caracteres estandarizada y ampliamente usada en la web. La codificación de caracteres es el método que usan las computadoras para almacenar caracteres como datos. El atributo charset se usa dentro de un elemento meta para establecer la codificación de caracteres a UTF-8.
 
 ## SEO y Compartición Social
 
