@@ -1,4 +1,6 @@
-# Conceptos Básicos de HTML
+# HTML Basico
+
+##  Conceptos Básicos de HTML
 
 **Rol de HTML:** HTML representa el contenido y la estructura de la página web.
 
