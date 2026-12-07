@@ -399,7 +399,7 @@ Todos los atributos que hemos aprendido hasta ahora también son compatibles en 
 
 ## Elementos HTML semánticos
 
-**Elemento de encabezado:**se utiliza para definir el encabezado de un documento o sección.
+**Elemento de encabezado:** se utiliza para definir el encabezado de un documento o sección.
 
 `<header>`
   `<h1>CatPhotoApp</h1>`
@@ -528,7 +528,7 @@ El atributo lang dentro de la etiqueta de apertura i se utiliza para especificar
   `Springfield, IL 62701`
 `</address>`
 
-**Elemento (fecha) hora (time):**se usa para representar una fecha y/o hora. El atributo datetime se usa para traducir fechas y horas a un formato legible por máquina.
+**Elemento (fecha) hora (time):** se usa para representar una fecha y/o hora. El atributo datetime se usa para traducir fechas y horas a un formato legible por máquina.
 
 `<p>`
   `The reservations are for the <time datetime="20:00">20:00 </time>`
@@ -536,7 +536,7 @@ El atributo lang dentro de la etiqueta de apertura i se utiliza para especificar
 
 **Atributo de fecha ISO 8601 (datetime):** se usa para representar fechas y horas en un formato legible por máquina. El formato estándar es YYYY-MM-DDThh:mm:ss, con la T mayúscula como separador entre la fecha y la hora.
 
-**Elemento de superíndice (sup):**se usa para representar texto en superíndice. Los casos de uso comunes para el elemento sup incluirían exponentes, letras superiores y números ordinales.
+**Elemento de superíndice (sup):** se usa para representar texto en superíndice. Los casos de uso comunes para el elemento sup incluirían exponentes, letras superiores y números ordinales.
 
 `<p>`
   `2<sup>2</sup> (2 squared) is 4.`
@@ -571,12 +571,14 @@ El atributo lang dentro de la etiqueta de apertura i se utiliza para especificar
 
 **Elemento de paréntesis de caída de ruby (rp):** se usa como sustituto para navegadores que no tienen soporte para mostrar anotaciones de ruby.
 
-**Elemento de texto ruby (rt):**se usa para indicar texto para la anotación ruby. Normalmente se utiliza para pronunciación, o detalles de traducción en la tipografía de Asia oriental.
+**Elemento de texto ruby (rt):** se usa para indicar texto para la anotación ruby. Normalmente se utiliza para pronunciación, o detalles de traducción en la tipografía de Asia oriental.
 
 `<ruby>`
   `明日 <rp>(</rp><rt>Ashita</rt><rp>)</rp>`
 `</ruby>`
-`Elemento de tachado (s): se usa para representar contenido que ya no es preciso o relevante.`
+
+**Elemento de tachado (s):** se usa para representar contenido que ya no es preciso o relevante.
+
 `<p>`
   `<s>Tomorrow's hike will be meeting at noon.</s>`
 `</p>`
@@ -589,7 +591,7 @@ El atributo lang dentro de la etiqueta de apertura i se utiliza para especificar
 `<a href="tel:+11234567890">Call us</a>`
 `<a href="mailto:example@email.com">Email us</a>`
 
-**Enlaces internos:**se usan para enlazar a otra sección de la página usando href="#id" en un elemento a y asignando al elemento de destino el mismo id. Esto se usa comúnmente para enlaces de salto, tablas de contenido o páginas largas con múltiples secciones.
+**Enlaces internos:** se usan para enlazar a otra sección de la página usando href="#id" en un elemento a y asignando al elemento de destino el mismo id. Esto se usa comúnmente para enlaces de salto, tablas de contenido o páginas largas con múltiples secciones.
 
 `<a href="#about-section">Go to About Section</a>`
 
