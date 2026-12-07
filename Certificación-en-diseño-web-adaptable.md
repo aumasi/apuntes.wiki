@@ -477,7 +477,9 @@ El atributo lang dentro de la etiqueta de apertura i se utiliza para especificar
 `</p>`
 
 **Elemento de lista de descripciones (dl):** se usa para representar una lista de agrupaciones término-descripción.
+
 **Elemento de término de descripción (dt):** se usa para representar el término que se está definiendo.
+
 **Elemento de detalles de descripción (dd):** se usa para representar la descripción del término.
 
 `<dl>`
