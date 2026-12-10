@@ -862,16 +862,18 @@ Magnificadores de pantalla: Programas de software que amplían el contenido de u
 
 **Atributos aria-label y aria-labelledby:** Estos atributos se usan para darle a un elemento un nombre programático (o accesible), lo que ayuda a las personas que usan tecnología asistiva (como lectores de pantalla) a entender el propósito del elemento. A menudo se usan cuando la etiqueta visual de un elemento es una imagen o símbolo en lugar de texto. aria-label te permite definir el nombre directamente en el atributo, mientras que aria-labelledby te permite hacer referencia a texto existente en la página.
 
-_<button aria-label="Search">_
-    _<i class="fas fa-search"></i>_
-_</button>_
-_<input type="text" aria-labelledby="search-btn">_
-_<button type="button" id="search-btn">Search</button>_
-_Atributo aria-hidden: Usado para ocultar un elemento de tecnologías de asistencia como los lectores de pantalla. Por ejemplo, esto puede utilizarse para ocultar imágenes decorativas que no proporcionan ningún contenido significativo._
-_<button>_
-    _<i class="fa-solid fa-gear" aria-hidden="true"></i>_
-    _<span class="label">Settings</span>_
-_</button>_
+`<button aria-label="Search">`
+    `_<i class="fas fa-search"></i>`
+`</button>_`
+`<input type="text" aria-labelledby="search-btn">`
+`<button type="button" id="search-btn">Search</button>`
+
+**Atributo aria-hidden:** Usado para ocultar un elemento de tecnologías de asistencia como los lectores de pantalla. Por ejemplo, esto puede utilizarse para ocultar imágenes decorativas que no proporcionan ningún contenido significativo.
+
+`<button>`
+    `<i class="fa-solid fa-gear" aria-hidden="true"></i>`
+    `<span class="label">Settings</span>`
+`</button>`
 
 **aria-describedby atributo:** Se utiliza para proporcionar información adicional sobre un elemento asociándolo con otro elemento que contiene la información. Esto da a las personas que utilizan lectores de pantalla acceso inmediato a la información adicional cuando navegan al elemento. El uso común incluiría asociar instrucciones de formato a una entrada de texto o un mensaje de error a una entrada después de una presentación de formulario no válida.
 
