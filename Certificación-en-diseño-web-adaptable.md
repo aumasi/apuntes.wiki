@@ -824,7 +824,7 @@ Magnificadores de pantalla: Programas de software que amplían el contenido de u
 
 **Elemento span para accesibilidad:** Un elemento span es un contenedor genérico en línea para contenido. Se usa comúnmente para estilizar un fragmento de texto de forma diferente al texto circundante, o para envolver texto y darle un id que otros elementos (como atributos ARIA) puedan referenciar.
 
-**Importancia de un buen texto alt:**Debes usar el atributo alt para proporcionar una alternativa textual para las imágenes. Esto ayuda a las personas que usan tecnologías asistivas a entender el contenido de la imagen.
+**Importancia de un buen texto alt:** Debes usar el atributo alt para proporcionar una alternativa textual para las imágenes. Esto ayuda a las personas que usan tecnologías asistivas a entender el contenido de la imagen.
 
 **Importancia de un buen texto de enlace:** Debes usar texto descriptivo en los enlaces para ayudar a los usuarios a entender el propósito del enlace. Esto ayuda a las personas que usan tecnologías asistivas a entender el propósito del enlace.
 
