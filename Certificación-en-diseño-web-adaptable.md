@@ -884,3 +884,379 @@ Magnificadores de pantalla: Programas de software que amplían el contenido de u
 `</form>`
 
 
+
+
+
+
+# Revisión de HTML
+
+## Conceptos Básicos de HTML
+
+**Rol del HTML:** HTML (Lenguaje de Marcado de Hipertexto) es la base de la estructura web, definiendo los elementos de una página web.
+Elementos HTML: Se usan para representar contenido en la página. La mayoría están formados por una etiqueta de apertura y una de cierre (por ejemplo, <h1></h1>, <p></p>).
+
+**Estructura de HTML:** HTML consiste en un head y un body, donde se estructuran los metadatos, estilos y contenido.
+
+**Elementos HTML comunes:** encabezados (<h1> - <h6>), párrafos (<p>) y contenedores div (<div>).
+
+**div elementos:** El elemento div es un elemento HTML genérico que no tiene significado semántico. Se utiliza como un contenedor genérico para contener otros elementos HTML.
+
+**Elementos Vacíos:** No tienen una etiqueta de cierre (por ejemplo, <img>).
+
+**Atributos:** Agregando metadatos y comportamiento a los elementos.
+
+## Identificadores y Agrupación
+
+**IDs:** Identificadores de elementos únicos.
+
+**Clases:** Agrupación de elementos para estilo y comportamiento.
+
+## Caracteres Especiales y Enlaces
+
+**Entidades HTML:** Usar caracteres especiales como &amp; y &lt;.
+
+**Elemento link:** Enlazando con hojas de estilo externas.
+
+**Elemento script:** Integrando archivos JavaScript externos.
+
+## Plantilla y Codificación
+
+**HTML boilerplate:** Estructura básica de una página web, que incluye los elementos DOCTYPE, html, head, y body. Debe usarse como punto de partida para un documento HTML.
+
+**Codificación de caracteres UTF-8:** Asegurar la visualización universal de caracteres.
+
+## SEO y Compartición Social
+
+**Etiquetas metadatos (description):** Proporcionando una corta descripción para la página web y afectando el SEO.
+
+**Etiquetas Open Graph:** Mejorando compartición en redes sociales.
+
+## Elementos Multimedios y Optimización
+
+**Elementos reemplazados:** Contenido embebido (por ejemplo, imágenes, iframes).
+
+**Optimizando medios:** Técnicas para mejorar el rendimiento de los medios.
+
+**Formatos de imagen y licencias:** Entendiendo derechos de uso y tipos.
+
+**SVGs:** Gráficos vectoriales escalables para visuales nítidos.
+
+## Integración Multimedia
+
+**Elementos de audio y video HTML:** Incorporando multimedia.
+
+**Incrustación con <iframe>**: Integrando contenido de video externo.
+
+## Rutas y Comportamiento de Enlaces
+
+**Tipos de atributo de destino:** Controlando el comportamiento de los enlaces.
+
+**Rutas absolutas vs. relativas:** Navegación por directorios.
+
+**Sintaxis de ruta:** Comprendiendo /, ./, ../ para la navegación de archivos.
+
+**Estados de enlace:** Gestionando diferentes interacciones de enlace (hover, activo).
+
+**Enlaces internos:** Enlaza a otra sección de la página usando href="#id" en un elemento a y asignando al elemento de destino el mismo id.
+
+## Importancia del HTML semántico
+
+**Jerarquía estructural para elementos de encabezado:** Es importante usar el elemento de encabezado correcto para mantener la jerarquía estructural del contenido. El elemento h1 es el nivel más alto de encabezado y el elemento h6 es el nivel más bajo de encabezado.
+
+**Elementos HTML presentacionales:** Elementos que definen la apariencia del contenido, por ejemplo, los elementos obsoletos center, big y font.
+
+**Elementos Semánticos de HTML:** Estos elementos proporcionan significado a la estructura del contenido. Ejemplos incluyen:
+
+**<header>:** Representa contenido introductorio.
+
+**<nav>:** Contiene enlaces de navegación.
+
+**<article>:** Representa contenido autónomo.
+
+**<aside>:** Usado para barras laterales o contenido relacionado.
+
+**<section>:** Agrupa contenido relacionado dentro de un documento
+
+**<footer>:** Define el pie de página para una sección o documento.
+
+**Elementos HTML semánticos**
+
+**Elemento de Énfasis (em):** Marca texto que tiene énfasis de presión.
+
+**Elemento de Texto Idiomático (i):** Usado para resaltar voz o estado de ánimo alternativo, términos idiomáticos de otro idioma, términos técnicos y pensamientos.
+
+**Elemento de Importancia Fuerte (strong):** Marca texto que tiene importancia fuerte.
+
+**Elemento para Llamar la Atención (b):** Usado para llamar la atención sobre el texto que no es importante para el significado del contenido.
+
+**Elemento de Lista de Descripción (dl):** Usado para representar una lista de agrupaciones de término-descripción.
+
+**Elemento de Término de Descripción (dt):** Usado para representar el término que se está definiendo.
+
+**Elemento de Detalles de Descripción (dd):** Usado para representar la descripción del término.
+
+**Elemento de Bloque de Cita (blockquote):** Usado para representar una sección que es citada de otra fuente.
+
+**Elemento de Cita en Línea (q):** Usado para representar una cita corta en línea.
+
+**Elemento de Abreviación (abbr):** Usado para representar una abreviatura o acrónimo.
+
+**Elemento de Dirección de Contacto (address):** Usado para representar la información de contacto.
+
+**Elemento (Fecha) Hora (time):** Usado para representar una fecha y/o hora.
+
+**Elemento de Superíndice (sup):** Usado para representar texto en superíndice.
+
+**Elemento de Subíndice (sub):** Usado para representar texto en subíndice.
+
+**Elemento de Código en Línea (code):** Usado para representar un fragmento de código informático.
+
+**Elemento de Anotación No Articulada (u):** Usado para representar un segmento de texto en línea que debe ser renderizado de una manera que indique que tiene una anotación no textual.
+
+**Elemento de Anotación Ruby (ruby):** Usado para representar el texto de una anotación ruby.
+
+**Elemento de Tachado (s):** Usado para representar contenido que ya no es preciso o relevante.
+
+## Elementos y Atributos de Formularios HTML
+
+### Formularios
+
+**form element:** Usado para crear un formulario HTML para la entrada del usuario.
+
+**Tipos de Entrada Comunes:**
+
+text, email, password, radio, checkbox, number, date.
+
+**action atributo:** se utiliza para especificar la URL a donde se deben enviar los datos del formulario.
+
+**method atributo:**se utiliza para especificar el método HTTP a utilizar al enviar los datos del formulario. Los métodos más comunes son GET y POST.
+
+`<form method="value-goes-here" action="url-goes-here">`
+  `<!-- inputs go inside here -->`
+`</form>`
+
+**input elemento:** se utiliza para crear un campo de entrada para la entrada del usuario.
+
+**Atributo type:** se usa para especificar el tipo de campo de entrada, por ejemplo, text, email, number, radio, checkbox.
+
+**placeholder atributo:** se utiliza para mostrar una pista al usuario de qué ingresar en el campo de entrada.
+
+**value atributo:** se utiliza para especificar el valor de la entrada. Si la entrada tiene un tipo button, el atributo value se puede utilizar para establecer el texto del botón.
+
+**name attribute:** usado para asignar un nombre a un campo de entrada, que sirve como clave cuando los datos del formulario se envían. Para los botones de opción, asignarles el mismo name los agrupa, de modo que solo una opción en el grupo puede ser seleccionada a la vez.
+
+**Atributo size:** usado para definir el número de caracteres que deben ser visibles mientras el usuario escribe en el input.
+
+**min attribute:** se puede usar con tipos de entrada como number para especificar el valor mínimo permitido en el campo de entrada.
+
+**max attribute:** se puede usar con tipos de entrada como number para especificar el valor máximo permitido en el campo de entrada.
+
+**Atributo minlength:** usado para especificar el número mínimo de caracteres requeridos en un campo de input.
+
+**Atributo maxlength:** usado para especificar el número máximo de caracteres permitidos en un campo de input.
+
+**required atributo:** se utiliza para especificar que un campo de entrada debe completarse antes de enviar el formulario.
+
+**disabled atributo:** se utiliza para especificar que un campo de entrada debe estar desactivado.
+
+**readonly atributo:** se utiliza para especificar que un campo de entrada es de sólo lectura.
+
+`<!-- Text input -->`
+`<input `
+  `type="text"`
+  `id="name"`
+  `name="name"`
+  `placeholder="e.g. Quincy Larson"`
+  `size="20"`
+  `minlength="5"`
+  `maxlength="30"`
+  `required`
+`/>`
+
+`<!-- Number input -->`
+`<input `
+  `type="number"`
+  `id="quantity"`
+  `name="quantity"`
+  `min="2"`
+  `max="10"`
+  `disabled`
+`/>`
+
+`<!-- Button -->`
+`<input type="button" value="Show Alert" />`
+
+**label elemento:** se utiliza para crear una etiqueta para un campo de entrada.
+
+**for atributo:** se utiliza para especificar para qué campo de entrada es la etiqueta.
+
+**Asociación implícita de formularios:** las entradas pueden asociarse con etiquetas envolviendo el campo de entrada dentro del elemento label.
+
+`<form action="">`
+  `<label>`
+    `Full Name:`
+    `<input type="text" />`
+  `</label>`
+`</form>`
+
+**Asociación explícita de formularios:** las entradas pueden asociarse con etiquetas usando el atributo for en el elemento label.
+
+`<form action="">`
+  `<label for="email">Email Address: </label>`
+  `<input type="email" id="email" />`
+`</form>`
+
+**Elemento button:** se usa para crear un botón clickeable. Un botón también puede tener un atributo type, que controla el comportamiento del botón cuando se activa, por ejemplo, submit, reset, button.
+
+`<button type="button">Show Form</button>`
+`<button type="submit">Submit Form</button>`
+`<button type="reset">Reset Form</button>`
+
+**fieldset elemento:** se utiliza para agrupar entradas relacionadas.
+
+**legend element:** se utiliza para agregar un pie de foto para describir el grupo de entradas.
+
+`<!-- Radio group -->`
+`<fieldset>`
+  `<legend>Was this your first time at our hotel?</legend>`
+
+  `<input id="yes-option" type="radio" name="hotel-stay" value="yes" />`
+  `<label for="yes-option">Yes</label>`
+
+  `<input id="no-option" type="radio" name="hotel-stay" value="no" />`
+  `<label for="no-option">No</label>`
+`</fieldset>`
+
+`<!-- Checkbox group -->`
+`<fieldset>`
+  `<legend>`
+    `Why did you choose to stay at our hotel? (Check all that apply)`
+  `</legend>`
+
+  `<input type="checkbox" id="location" name="location" value="location" />`
+  `<label for="location">Location</label>`
+
+  `<input type="checkbox" id="price" name="price" value="price" />`
+  `<label for="price">Price</label>`
+`</fieldset>`
+
+**Estado enfocado:** este es el estado de un campo de entrada cuando es seleccionado por el usuario.
+
+## Trabajando con Elementos y Atributos de Tabla HTML
+
+**Elemento de tabla:** se utiliza para crear una tabla HTML.
+
+**Elemento de encabezado de tabla (thead):** se utiliza para agrupar el contenido del encabezado en una tabla HTML.
+
+**Elemento de fila de tabla (tr):** se utiliza para crear una fila en una tabla HTML.
+
+**Elemento de encabezado de celda de tabla (th):** se utiliza para crear una celda de encabezado en una tabla HTML.
+
+**Elemento del cuerpo de la tabla (tbody):** se utiliza para agrupar el contenido del cuerpo en una tabla HTML.
+
+**Elemento de celda de datos de tabla (td):** se utiliza para crear una celda de datos en una tabla HTML.
+
+**Elemento del pie de página de la tabla (tfoot):** se utiliza para agrupar el contenido del pie de página en una tabla HTML.
+
+**caption element:** utilizado para agregar un título a una tabla HTML.
+
+**colspan attribute:** utilizado para especificar el número de columnas que debe abarcar una celda de tabla.
+
+`<table>`
+  `<caption>Exam Grades</caption>`
+
+  `<thead>`
+    `<tr>`
+      `<th>Last Name</th>`
+      `<th>First Name</th>`
+      `<th>Grade</th>`
+    `</tr>`
+  `</thead>`
+
+  `<tbody>`
+    `<tr>`
+      `<td>Davis</td>`
+      `<td>Alex</td>`
+      `<td>54</td>`
+    `</tr>`
+
+    `<tr>`
+      `<td>Doe</td>`
+      `<td>Samantha</td>`
+      `<td>92</td>`
+    `</tr>`
+
+    `<tr>`
+      `<td>Rodriguez</td>`
+      `<td>Marcus</td>`
+      `<td>88</td>`
+    `</tr>`
+  `</tbody>`
+
+  `<tfoot>`
+    `<tr>`
+      `<td colspan="2">Average Grade</td>`
+      `<td>78</td>`
+    `</tr>`
+  `</tfoot>`
+`</table>`
+
+## Herramientas HTML
+
+**Validador HTML:** Una herramienta que revisa la sintaxis del código HTML para asegurar que es válido.
+
+**Inspector DOM:** Una herramienta que te permite inspeccionar y modificar la estructura HTML de una página web.
+
+**Herramientas para Desarrolladores (Devtools):** Un conjunto de herramientas para desarrolladores web integradas directamente en el navegador que te ayudan a depurar, perfilar y analizar páginas web.
+
+## Introducción a la Accesibilidad
+
+**Guías de Accesibilidad para Contenidos Web:** Las Guías de Accesibilidad para Contenidos Web (WCAG) son un conjunto de guías para hacer el contenido web más accesible para personas con discapacidades. Los cuatro principios de WCAG son POUR que significa Perceptible, Operable, Comprensible, y Robusto.
+
+## Tecnología de Asistencia para la Accesibilidad
+
+**Lectores de pantalla:** Programas de software que leen el contenido de una pantalla de computadora en voz alta. Son utilizadas por personas que son ciegas o tienen deficiencia visual para acceder a la web.
+
+**Teclados de texto grande o braille:** Se utilizan por personas con discapacidades visuales para acceder a la web.
+
+**Magnificadores de pantalla:** Programas de software que amplían el contenido de una pantalla de computadora. Son utilizadas por personas con visión baja para acceder a la web.
+
+**Dispositivos de puntero alternativos:** Se utilizan por personas con discapacidades de movilidad para acceder a la web. Esto incluye dispositivos como joysticks, trackballs, y touchpads.
+
+**Reconocimiento de voz:** Se utiliza por personas con discapacidades de movilidad para acceder a la web. Permite a los usuarios controlar un ordenador usando su voz.
+
+## Herramientas de Auditoría de Accesibilidad
+
+**Herramientas Comunes de Accesibilidad:** Google Lighthouse, Wave, IBM Equal Accessibility Checker, y axe DevTools son algunas de las herramientas de accesibilidad comunes utilizadas para auditar la accesibilidad de un sitio web.
+
+## Mejores Prácticas de Accesibilidad
+
+**Estructura de nivel de encabezado adecuado:** Debe utilizar niveles de encabezado adecuados para crear una estructura lógica para su contenido. Esto ayuda a las tecnologías de asistencia a entender el contenido de tu sitio web.
+
+**Accesibilidad y Tablas:** Al utilizar tablas, debes usar el elemento th para definir celdas de encabezado y el elemento td para definir celdas de datos. Esto ayuda a las tecnologías de asistencia a entender la estructura de la tabla.
+
+**Importancia de que las entradas tengan una etiqueta asociada:** Debes usar el elemento label para asociar etiquetas con inputs de formulario. Esto ayuda a las tecnologías de asistencia a entender el propósito del input.
+
+**Importancia de un buen texto alt:** Debe utilizar el atributo alt para proporcionar una alternativa de texto para imágenes. Esto ayuda a las tecnologías de asistencia a entender el contenido de la imagen.
+
+**Importancia de un buen texto de enlace:** Debe utilizar texto descriptivo para los enlaces para ayudar a los usuarios a comprender el propósito del enlace.
+
+**Mejores prácticas para hacer el contenido de audio y video accesible:** Debe proporcionar subtítulos y transcripciones para el contenido de audio y video para hacerlo accesible a las personas con discapacidades auditivas. También debe proporcionar descripciones de audio para el contenido de video para hacerlo accesible a las personas con discapacidades visuales.
+
+**tabindex atributo:** Se utiliza para hacer que los elementos sean enfocables y definir el orden relativo en el que deben ser navegados utilizando el teclado. Es importante no utilizar nunca el atributo tabindex con un valor mayor que 0. En su lugar, debes utilizar un valor de 0 o -1.
+
+**accesskey atributo:** Se utiliza para definir un atajo de teclado para un elemento. Esto puede ayudar a los usuarios con discapacidades motrices a navegar más fácilmente por el sitio web.
+
+## WAI-ARIA, Roles y Atributos
+
+**WAI-ARIA:** Significa Iniciativa de Accesibilidad Web - Aplicaciones de Internet Ricas Accesibles. Es un conjunto de atributos que se pueden añadir a los elementos HTML para mejorar la accesibilidad. Proporciona información adicional a las tecnologías de asistencia sobre el propósito y la estructura del contenido.
+
+**Roles ARIA:** Un conjunto de roles predefinidos que se pueden añadir a los elementos HTML para definir su propósito. Esto ayuda a las tecnologías de asistencia a entender el contenido del sitio web. Ejemplos incluyen role="tab", role="menu", y role="alert".
+
+**Atributos aria-label y aria-labelledby:** Estos atributos se usan para darle a un elemento un nombre programático (o accesible), lo que ayuda a la tecnología asistiva (como los lectores de pantalla) a entender el propósito del elemento. Se usan frecuentemente cuando la etiqueta visual de un elemento es una imagen o símbolo en lugar de texto. aria-label te permite definir el nombre directamente en el atributo, mientras que aria-labelledby te permite hacer referencia a texto existente en la página.
+
+**Atributo aria-hidden:** Usado para ocultar un elemento de tecnologías de asistencia como los lectores de pantalla. Por ejemplo, esto puede utilizarse para ocultar imágenes decorativas que no proporcionan ningún contenido significativo.
+
+**aria-describedby atributo:** Se utiliza para proporcionar información adicional sobre un elemento asociándolo con otro elemento que contiene la información. Esto ayuda a las tecnologías de asistencia a entender el propósito del elemento.
+
+
