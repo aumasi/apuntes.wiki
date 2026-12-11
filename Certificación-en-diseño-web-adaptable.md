@@ -4,7 +4,7 @@
 
 **Rol de HTML:** HTML representa el contenido y la estructura de la página web.
 
-**Elementos HTML:** Los elementos son los bloques de construcción de un documento HTML. Representan títulos, párrafos, enlaces, imágenes y más. La mayoría de los elementos HTML consisten en una etiqueta de apertura (<elementName>) y una etiqueta de cierre (</elementName>).
+**Elementos HTML:** Los elementos son los bloques de construcción de un documento HTML. Representan títulos, párrafos, enlaces, imágenes y más. La mayoría de los elementos HTML consisten en una etiqueta de apertura (`<elementName>`) y una etiqueta de cierre (`</elementName>`).
 
 Esta es la sintáxis básica:
 
@@ -893,15 +893,15 @@ Magnificadores de pantalla: Programas de software que amplían el contenido de u
 ## Conceptos Básicos de HTML
 
 **Rol del HTML:** HTML (Lenguaje de Marcado de Hipertexto) es la base de la estructura web, definiendo los elementos de una página web.
-Elementos HTML: Se usan para representar contenido en la página. La mayoría están formados por una etiqueta de apertura y una de cierre (por ejemplo, <h1></h1>, <p></p>).
+Elementos HTML: Se usan para representar contenido en la página. La mayoría están formados por una etiqueta de apertura y una de cierre (por ejemplo, `<h1></h1>`, `<p></p>`).
 
 **Estructura de HTML:** HTML consiste en un head y un body, donde se estructuran los metadatos, estilos y contenido.
 
-**Elementos HTML comunes:** encabezados (<h1> - <h6>), párrafos (<p>) y contenedores div (<div>).
+**Elementos HTML comunes:** encabezados (`<h1>` - `<h6>`), párrafos (`<p>`) y contenedores div (`<div>`).
 
 **div elementos:** El elemento div es un elemento HTML genérico que no tiene significado semántico. Se utiliza como un contenedor genérico para contener otros elementos HTML.
 
-**Elementos Vacíos:** No tienen una etiqueta de cierre (por ejemplo, <img>).
+**Elementos Vacíos:** No tienen una etiqueta de cierre (por ejemplo, `<img>`).
 
 **Atributos:** Agregando metadatos y comportamiento a los elementos.
 
